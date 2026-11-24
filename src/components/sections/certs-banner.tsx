@@ -34,12 +34,10 @@ const CertItem = ({ src, alt, label }: { src: string; alt: string; label: string
 
 const PassiItem = () => (
   <div className="flex items-center gap-3 flex-shrink-0 px-6">
-    <div className="w-12 h-12 rounded-full border border-amber-500/40 bg-amber-500/10 flex items-center justify-center flex-shrink-0">
-      <span className="text-amber-400 font-bold text-xs">PASSI</span>
+    <div className="h-12 flex items-center justify-center flex-shrink-0 bg-white rounded-md px-2">
+      <Image src="/visa-securite-anssi.png" alt="Visa de sécurité ANSSI" width={720} height={352} className="h-10 w-auto object-contain" />
     </div>
-    <span className="text-amber-500/70 text-sm font-medium whitespace-nowrap">
-      Qualification ANSSI <span className="text-amber-600/60 text-xs">(en cours)</span>
-    </span>
+    <span className="text-slate-400 text-sm font-medium whitespace-nowrap">Qualifié PASSI · ANSSI</span>
   </div>
 );
 

@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import Image from 'next/image';
+import { VisaLogo, PASSI_SCOPES } from '@/components/brand/PassiBand';
 import { ArrowRight } from 'lucide-react';
 import { StaticThemeShell } from '@/components/static-theme/StaticThemeShell';
 
@@ -51,9 +52,28 @@ export default function CertificationsPage() {
           </p>
           <h1>Certifications &amp; accréditations</h1>
           <p className="hero-sub">
-            Notre niveau d&apos;exigence se vérifie. Le cabinet et ses consultants s&apos;appuient sur des
-            référentiels reconnus, de la conformité (ISO 27001, HDS, RGPD) à la sécurité offensive (OSCP, CEH, PNPT, CRTP, CRTE).
+            Notre niveau d&apos;exigence se vérifie. SecuriTrust est qualifié PASSI par l&apos;ANSSI, et le cabinet et ses
+            consultants s&apos;appuient sur des référentiels reconnus, de la conformité (ISO 27001, HDS, RGPD) à la sécurité
+            offensive (OSCP, CEH, PNPT, CRTP, CRTE).
           </p>
+        </div>
+      </section>
+
+      <section className="sec" style={{ paddingTop: 0 }}>
+        <div className="wrap">
+          <div className="sec-head">
+            <h2>Qualification ANSSI</h2>
+          </div>
+          <article className="pilier" style={{ display: 'flex', flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', gap: '20px 32px' }}>
+            <VisaLogo height={96} />
+            <div style={{ flex: '1 1 280px', minWidth: 0 }}>
+              <h3 style={{ fontSize: 20, marginBottom: 8 }}>PASSI — Prestataire d&apos;audit de la sécurité des systèmes d&apos;information</h3>
+              <p>
+                SecuriTrust est qualifié PASSI par l&apos;Agence nationale de la sécurité des systèmes d&apos;information (ANSSI)
+                pour les {PASSI_SCOPES}.
+              </p>
+            </div>
+          </article>
         </div>
       </section>
 

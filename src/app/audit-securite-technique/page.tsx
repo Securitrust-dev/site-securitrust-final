@@ -1,6 +1,7 @@
 'use client';
 
 import { Navbar } from '@/components/sections/navbar';
+import { PassiBand } from '@/components/brand/PassiBand';
 import { PromoBanner } from '@/components/sections/promo-banner';
 import { Footer } from '@/components/sections/footer';
 import { InternalLinks } from '@/components/InternalLinks';
@@ -45,6 +46,8 @@ export default function AuditSecuriteTechniquePage() {
             </div>
           </div>
         </section>
+
+        <PassiBand />
 
         <section className="relative z-10 border-y border-white/5 bg-black/40">
           <div className="max-w-7xl mx-auto px-6 py-6 flex items-center gap-10 overflow-hidden">

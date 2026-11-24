@@ -167,3 +167,11 @@ Une entrée par action publiée ou proposée, la plus récente en haut :
   positions et clics de « / » dans Search Console sur les 2 à 4 semaines suivantes.
 - 2026-11-12 · Claude (demande explicite de l'utilisateur) · accueil : logo 3D retiré
   derrière le titre (scène Three.js supprimée, le reste de la page est inchangé).
+- 2026-11-24 · Claude (demande explicite de l'utilisateur) · qualification PASSI de
+  SecuriTrust par l'ANSSI : logo Visa de sécurité (fourni par l'ANSSI) et mention
+  « qualifié PASSI pour les tests d'intrusion et l'audit de configuration » (portées
+  confirmées par l'utilisateur). Encart après le hero sur /pentest, /pentest-externe,
+  /pentest-interne, /pentest-paris, /audit-securite-technique, /pentest-web, /pentest-ad,
+  /pentest-mobile et /audit-o365 ; section « Qualification ANSSI » sur /certifications ;
+  mention dans le hero de l'accueil (gel levé par l'utilisateur pour cet ajout) ; FAQ PASSI
+  du guide pentest web mise à jour. Pas d'affichage sur les autres prestations.

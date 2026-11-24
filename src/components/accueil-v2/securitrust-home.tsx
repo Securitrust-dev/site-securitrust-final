@@ -3,6 +3,7 @@
 import { useState, type FormEvent } from "react";
 import { ArrowRight, BadgeCheck, Bug, CalendarClock, Check, ChevronDown, ClipboardCheck, Phone, Scale, ShieldCheck, Star, UserCog } from "lucide-react";
 import { Button } from "@/components/accueil-v2/ui/button";
+import { VisaLogo } from "@/components/brand/PassiBand";
 import { contact, team } from "@/lib/accueil-v2/securitrust-content";
 import { SecuriTrustHeader } from "@/components/accueil-v2/securitrust-header";
 import { ContactCaptcha } from "@/components/accueil-v2/contact-captcha";
@@ -88,7 +89,8 @@ export function SecuriTrustHome() {
           <p className="mb-5 flex items-center gap-2 text-base font-medium text-accent"><ShieldCheck className="size-4" /> SecuriTrust · Depuis 2016</p>
           <h1 className="text-4xl font-semibold leading-tight md:text-5xl">Cabinet de <span className="text-accent">cybersécurité</span> à Paris</h1>
           <p className="mt-6 max-w-lg text-lg leading-relaxed text-muted-foreground">Certification ISO 27001, obligations NIS2 et DORA, tests d’intrusion : partez de votre enjeu, nous construisons la suite avec vous.</p>
-          <div className="mt-7 flex flex-wrap gap-x-5 gap-y-3 text-base text-muted-foreground"><span className="flex items-center gap-2"><Check className="size-4 text-success" /> Intervenant senior</span></div>
+          <div className="mt-7 flex flex-wrap gap-x-5 gap-y-3 text-base text-muted-foreground"><span className="flex items-center gap-2"><Check className="size-4 text-success" /> Intervenant senior</span><span className="flex items-center gap-2"><Check className="size-4 text-success" /> Qualifié PASSI par l’ANSSI</span></div>
+          <div className="mt-6 flex flex-wrap items-center gap-x-4 gap-y-3"><VisaLogo height={48} /><p className="max-w-xs text-base leading-snug text-muted-foreground">Tests d’intrusion et audit de configuration qualifiés PASSI</p></div>
           <figure className="mt-8 max-w-lg border-l-2 border-accent pl-5">
             <div aria-label="5 étoiles sur 5" className="flex gap-1 text-primary">{Array.from({ length: 5 }, (_, index) => <Star key={index} className="size-4 fill-current" />)}</div>
             <blockquote className="mt-3 text-lg leading-relaxed">« Securitrust nous accompagne avec succès depuis 9 ans. »</blockquote>
