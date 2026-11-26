@@ -318,3 +318,13 @@
   .st-sticky-cta .btn { display: flex; justify-content: center; width: 100%; padding: 14px; box-sizing: border-box; }
   body:has(.st-sticky-cta) { padding-bottom: 76px; }
 }
+
+/* Sélecteur de langue FR / EN (visible sur toutes les tailles d'écran). */
+:is(#sc-header, #sc-footer):is(#sc-header, #sc-footer) .sc-lang {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-width: 44px; height: 44px; padding: 0 10px; margin-left: 8px;
+  border: 1px solid var(--sc-line); border-radius: 10px;
+  color: var(--sc-text); font-size: 0.82rem; font-weight: 700; letter-spacing: 0.08em; text-decoration: none;
+}
+:is(#sc-header, #sc-footer):is(#sc-header, #sc-footer) .sc-lang:hover { border-color: var(--sc-accent); color: #fff; }
+@media (min-width: 1200px) { :is(#sc-header, #sc-footer):is(#sc-header, #sc-footer) .sc-lang { order: 10; height: 40px; } }

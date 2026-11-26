@@ -175,3 +175,10 @@ Une entrée par action publiée ou proposée, la plus récente en haut :
   /pentest-mobile et /audit-o365 ; section « Qualification ANSSI » sur /certifications ;
   mention dans le hero de l'accueil (gel levé par l'utilisateur pour cet ajout) ; FAQ PASSI
   du guide pentest web mise à jour. Pas d'affichage sur les autres prestations.
+- 2026-11-26 · Claude (demande explicite de l'utilisateur) · site bilingue, première étape :
+  bouton FR/EN dans tous les en-têtes (gabarit commun, pages statiques, accueil, LP RSSI
+  anglaise). Le bouton pointe vers /lang/en ou /lang/fr, qui renvoie vers la page
+  équivalente (table LANG_PAIRS de src/site-chrome/i18n.mjs) ou, à défaut, vers l'accueil
+  de la langue. Accueil anglais créé sur /en (traduction de l'accueil, formulaire raccordé
+  au même /api/contact). /en ne redirige plus vers /en/outsourced-ciso. Pages anglaises en
+  noindex et hreflang désactivés tant que la relecture n'est pas validée (EN_INDEXABLE).

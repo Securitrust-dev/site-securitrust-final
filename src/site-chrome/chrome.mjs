@@ -175,8 +175,22 @@ const link = ({ label, href }, cls = '') =>
  *   fixed : superposé au contenu (pages React qui réservent déjà la place en haut) ;
  *   sticky : dans le flux, collé en haut au défilement (landing pages).
  */
-export function renderHeader({ position = 'sticky' } = {}) {
-  const items = NAV.map((item) =>
+// Navigation de la version anglaise : uniquement les pages déjà traduites.
+export const NAV_EN = [
+  { label: 'Outsourced CISO', href: '/en/outsourced-ciso' },
+  { label: 'Contact', href: '/en#contact' },
+];
+
+/** Bouton de langue : lien vers /lang/<autre langue>, qui redirige vers la page équivalente. */
+export function renderLangSwitch(lang = 'fr') {
+  return lang === 'en'
+    ? '<a class="sc-lang" href="/lang/fr" hreflang="fr" lang="fr" aria-label="Version française">FR</a>'
+    : '<a class="sc-lang" href="/lang/en" hreflang="en" lang="en" aria-label="English version">EN</a>';
+}
+
+export function renderHeader({ position = 'sticky', lang = 'fr' } = {}) {
+  const nav = lang === 'en' ? NAV_EN : NAV;
+  const items = nav.map((item) =>
     item.children
       ? `<div class="sc-item">${link(item, 'sc-top sc-has-drop')}<div class="sc-drop">${item.children
           .map((c) => link(c))
@@ -185,15 +199,16 @@ export function renderHeader({ position = 'sticky' } = {}) {
   ).join('');
 
   return `<header id="sc-header" class="sc-header sc-header--${position}"><div class="sc-wrap sc-bar">`
-    + `<a class="sc-brand" href="/">${LOGO}</a>`
+    + `<a class="sc-brand" href="${lang === 'en' ? '/en' : '/'}">${LOGO}</a>`
     // Téléphone cliquable, visible seulement quand le menu est replié (mobile, tablette).
     + `<a class="sc-tel" href="tel:${NAP.phoneHref}" aria-label="Appeler SecuriTrust au ${NAP.phoneDisplay}">`
     + '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>'
     + `<span>${NAP.phoneDisplay}</span></a>`
-    + '<input type="checkbox" id="sc-menu" class="sc-menu-toggle" aria-label="Ouvrir le menu" />'
+    + renderLangSwitch(lang)
+    + `<input type="checkbox" id="sc-menu" class="sc-menu-toggle" aria-label="${lang === 'en' ? 'Open the menu' : 'Ouvrir le menu'}" />`
     + '<label for="sc-menu" class="sc-burger" aria-hidden="true"><span></span></label>'
-    + `<nav class="sc-nav" aria-label="Navigation principale">${items}`
-    + `<a class="sc-cta" href="${NAP.calendly}" target="_blank" rel="noopener noreferrer">Parler à un expert</a>`
+    + `<nav class="sc-nav" aria-label="${lang === 'en' ? 'Main navigation' : 'Navigation principale'}">${items}`
+    + `<a class="sc-cta" href="${NAP.calendly}" target="_blank" rel="noopener noreferrer">${lang === 'en' ? 'Talk to an expert' : 'Parler à un expert'}</a>`
     + '</nav></div></header>';
 }
 

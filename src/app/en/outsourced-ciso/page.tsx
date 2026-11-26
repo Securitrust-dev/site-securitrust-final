@@ -138,6 +138,7 @@ export default function HomeDesignLPEnPage() {
             <div className="hero-left">
               <div className="brandbar">
                 <img className="brand-logo" src="https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/render/image/public/project-uploads/b678629c-2039-47c7-900d-278085219d70/image-1769766433152.png?width=400&resize=contain" alt="SecuriTrust" width={180} height={37} />
+                <a href="/lang/fr" hrefLang="fr" lang="fr" aria-label="Version française" style={{ marginLeft: "auto", display: "inline-flex", alignItems: "center", justifyContent: "center", minWidth: 44, height: 44, padding: "0 10px", border: "1px solid rgba(255,255,255,.18)", borderRadius: 10, color: "#e3ecf7", fontWeight: 700, fontSize: 14, letterSpacing: ".08em", textDecoration: "none" }}>FR</a>
               </div>
 
               <p className="eyebrow">Cybersecurity consultancy</p>

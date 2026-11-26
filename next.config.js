@@ -109,7 +109,7 @@ const nextConfig = {
       { source: '/cyber-pilote2', destination: '/rssi-externalise', permanent: true },
       // L'ancienne URL de preview de la LP pointe désormais vers la page RSSI canonique.
       // Le segment de langue seul ne doit pas renvoyer un 404.
-      { source: '/en', destination: '/en/outsourced-ciso', permanent: false },
+      // /en est désormais l'accueil anglais (src/app/en/page.tsx), 26/11/2026.
       { source: '/rssi-externalise-lp', destination: '/rssi-externalise', permanent: true },
       // Article de blog qui cannibalisait la LP « RSSI externalisé » : on redirige
       // vers la LP canonique pour consolider le référencement sur une seule URL.

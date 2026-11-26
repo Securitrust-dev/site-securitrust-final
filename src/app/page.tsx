@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { SecuriTrustHome } from '@/components/accueil-v2/securitrust-home';
+import { languageAlternates } from '@/site-chrome/i18n.mjs';
 import './accueil.css';
 
 // Accueil (export Lovable, validé le 12/11/2026). Remplace la page statique public/index.html,
@@ -9,7 +10,7 @@ export const metadata: Metadata = {
   title: { absolute: 'SecuriTrust — Cabinet de cybersécurité à Paris' },
   description:
     'Cabinet de cybersécurité à Paris : accompagnement ISO 27001, NIS2 et DORA, pentest et RSSI externalisé. Échangez avec les experts SecuriTrust.',
-  alternates: { canonical: '/' },
+  alternates: { canonical: '/', languages: languageAlternates('/') },
   openGraph: {
     title: 'SecuriTrust — Cabinet de cybersécurité à Paris',
     description: 'Partez de votre besoin : certification, conformité, tests d’intrusion ou pilotage de votre sécurité.',
