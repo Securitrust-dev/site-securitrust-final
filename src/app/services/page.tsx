@@ -127,7 +127,7 @@ export default function ServicesPage() {
           </div>
           
           <h1 className="brand-h1">
-            <span className="block">Votre prestataire</span>
+            <span className="block">Nos services</span>
             <span className="block">en cybersécurité,</span>
             <span className="block text-cyan-400">de l&apos;audit au pilotage</span>
           </h1>

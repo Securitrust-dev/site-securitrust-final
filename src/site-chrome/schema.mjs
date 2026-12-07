@@ -165,7 +165,7 @@ const PAGES = {
 
   '/audit-cybersecurite': ['Audit de cybersécurité', '/'],
   '/audit-code-source': ['Audit de code source', '/audit-cybersecurite'],
-  '/audit-flash': ['Audit flash', '/audit-cybersecurite'],
+  '/audit-flash': ['Diagnostic flash', '/audit-cybersecurite'],
   '/audit-organisationnel': ['Audit organisationnel', '/audit-cybersecurite'],
   '/audit-securite-technique': ['Audit de sécurité technique', '/audit-cybersecurite'],
   '/evaluation-maturite': ['Évaluation de maturité', '/audit-cybersecurite'],

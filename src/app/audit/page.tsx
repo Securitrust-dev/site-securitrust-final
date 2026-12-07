@@ -27,7 +27,7 @@ const FAQ_ITEMS = [
   },
   {
     question: 'Qu\'est-ce qu\'un audit flash cybersécurité ?',
-    answer: 'L\'audit flash est un diagnostic express réalisé en 1 à 2 jours. Il permet d\'identifier rapidement les risques critiques sans attendre un audit complet. Idéal pour une décision rapide (achat, due diligence, incident récent) ou pour préparer un audit plus approfondi.',
+    answer: 'L\'audit flash est un diagnostic express réalisé en 3 à 5 jours selon le périmètre. Il permet d\'identifier rapidement les risques critiques sans attendre un audit complet. Idéal pour une décision rapide (achat, due diligence, incident récent) ou pour préparer un audit plus approfondi.',
   },
   {
     question: 'Combien de temps dure un audit cybersécurité complet ?',

@@ -49,7 +49,7 @@ export const META_DESCRIPTIONS = {
   '/rgpd': 'Mise en conformité RGPD : audit, registre des traitements, AIPD, contrats de sous-traitance, DPO externalisé et sensibilisation des équipes.',
 
   // Tests d'intrusion et audits techniques
-  '/pentest': 'Test d’intrusion (pentest) à Paris par des experts certifiés OSCP : externe dès 2 000 € HT, interne, web, Active Directory. Tarifs indicatifs et devis en 24 h.',
+  '/pentest': 'Pentest par des experts certifiés OSCP, cabinet qualifié PASSI : externe dès 2 000 € HT, interne, web, Active Directory. Tarifs indicatifs et devis en 24 h.',
   '/pentest-paris': 'Test d’intrusion à Paris : nos pentesteurs certifiés OSCP et CEH évaluent vos applications, votre réseau et votre Active Directory depuis notre cabinet du 16e.',
   '/pentest-externe': 'Test d’intrusion externe de 2 000 à 3 500 € HT : nos pentesteurs certifiés OSCP attaquent vos sites, API, VPN et messagerie. Rapport CVSS et retest inclus.',
   '/pentest-interne': 'Pentest interne de 2 500 à 4 500 € HT : simulation d’un attaquant présent sur votre réseau, mouvements latéraux, Active Directory et segmentation.',
@@ -60,7 +60,7 @@ export const META_DESCRIPTIONS = {
   '/red-team': 'Exercice Red Team : une attaque ciblée et réaliste pour mesurer la capacité de vos équipes à détecter et à répondre à l’intrusion.',
   '/audit-o365': 'Audit de sécurité Microsoft 365 : identités et MFA, accès conditionnel, messagerie, partage de données et Secure Score, avec un plan d’action priorisé.',
   '/audit-cybersecurite': 'Audit de cybersécurité à Paris : organisation, configurations, accès et conformité (ISO 27001, ANSSI, NIS2, DORA) évalués, avec un plan d’action priorisé.',
-  '/audit-flash': 'Audit flash cybersécurité en 1 à 2 jours : diagnostic express de vos risques critiques et premières recommandations, idéal avant un audit complet.',
+  '/audit-flash': 'Diagnostic flash cybersécurité en 3 à 5 jours : vulnérabilités critiques, configurations clés, rapport synthétique et plan d’action prioritaire.',
   '/audit-code-source': 'Audit de code source : revue manuelle et outillée pour détecter injections, failles d’authentification et erreurs de logique avant la mise en production.',
   '/audit-organisationnel': 'Audit organisationnel de la sécurité : gouvernance SSI, rôles et responsabilités, politiques, processus et facteur humain, avec des recommandations concrètes.',
   '/audit-securite-technique': 'Audit de sécurité technique de votre infrastructure : vulnérabilités, configurations, architecture et procédures d’exploitation, rapport priorisé.',

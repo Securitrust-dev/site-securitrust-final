@@ -68,7 +68,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     '/politique-de-confidentialite',
     '/politique-de-cookies',
     '/cas-clients',
-    '/prise-de-rdv',
     '/red-team',
     '/rgpd',
     '/rssi-externalise',

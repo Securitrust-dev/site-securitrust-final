@@ -182,3 +182,15 @@ Une entrée par action publiée ou proposée, la plus récente en haut :
   de la langue. Accueil anglais créé sur /en (traduction de l'accueil, formulaire raccordé
   au même /api/contact). /en ne redirige plus vers /en/outsourced-ciso. Pages anglaises en
   noindex et hreflang désactivés tant que la relecture n'est pas validée (EN_INDEXABLE).
+- 2026-12-07 · Claude (demande explicite de l'utilisateur, plan « 1re page ») · relevé Search
+  Console 60 jours (7 oct.–5 déc.). /audit-flash recentrée sur « diagnostic flash
+  cybersécurité » : title, H1, meta, définition, publics (PME, ETI, directions techniques et
+  RSSI), déroulé en 6 étapes et FAQ (+ FAQPage), durée corrigée à 3 à 5 jours selon le
+  périmètre (validée par l'utilisateur, aussi dans la FAQ de /audit). /pentest-web : title
+  « site web et d'API » et encadré définition / méthode / outils en tête. /pentest-paris :
+  title recentré sur « test d'intrusion à Paris », espace ajouté dans le H1. Doublons
+  (arbitrage laissé à Claude) : /prise-de-rdv en noindex et retirée du plan du site,
+  /rgpd ne cite plus « DPO externalisé » dans son title, H1 de /services « Nos services en
+  cybersécurité » (au lieu de « Votre prestataire »), meta de /pentest sans « à Paris ».
+  À faire après le 15/12 : retirer « à Paris » du title de /pentest-externe et passer sa FAQ
+  audit flash de « 1 à 2 jours » à « 3 à 5 jours ».
