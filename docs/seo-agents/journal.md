@@ -194,3 +194,7 @@ Une entrée par action publiée ou proposée, la plus récente en haut :
   cybersécurité » (au lieu de « Votre prestataire »), meta de /pentest sans « à Paris ».
   À faire après le 15/12 : retirer « à Paris » du title de /pentest-externe et passer sa FAQ
   audit flash de « 1 à 2 jours » à « 3 à 5 jours ».
+- 2026-12-07 · Claude (accord de l'utilisateur) · redirections 301 des 404 encore connues de
+  Google : deux anciens guides NIS2 2026 → /nis2, ancien article DORA → /dora,
+  /politique-confidentialite → /politique-de-confidentialite, /cgu → /mentions-legales,
+  /fr → /. Laissées en 404 : articles retirés volontairement et URL parasites ($, &).

@@ -65,6 +65,13 @@ const nextConfig = {
       { source: '/portfolio', destination: '/cas-clients', permanent: true },
       { source: '/certification-iso-27001', destination: '/iso27001', permanent: true },
       { source: '/test-site-web', destination: '/pentest-web', permanent: true },
+      // 404 relevées dans la Search Console le 07/12/2026 : anciennes URL encore connues de Google.
+      { source: '/articles/nis2-en-2026-guide-pme-eti-francaises', destination: '/nis2', permanent: true },
+      { source: '/articles/nis2-en-2026-guide-complet-pour-pme-et-eti-francaises', destination: '/nis2', permanent: true },
+      { source: '/articles/dora-comment-se-preparer-au-reglement-europeen', destination: '/dora', permanent: true },
+      { source: '/politique-confidentialite', destination: '/politique-de-confidentialite', permanent: true },
+      { source: '/cgu', destination: '/mentions-legales', permanent: true },
+      { source: '/fr', destination: '/', permanent: true },
       // Fusions du 29/10/2026 : pages faibles supprimées, redirigées vers la page qui reprend le sujet.
       // Fusionnée dans /pentest le 9 novembre 2026 (contenu repris dans « Quel test pour quel enjeu ? »)
       { source: '/cybersecurite-operationnelle', destination: '/pentest', statusCode: 301 },
