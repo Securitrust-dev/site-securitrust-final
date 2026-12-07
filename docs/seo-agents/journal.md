@@ -198,3 +198,10 @@ Une entrée par action publiée ou proposée, la plus récente en haut :
   Google : deux anciens guides NIS2 2026 → /nis2, ancien article DORA → /dora,
   /politique-confidentialite → /politique-de-confidentialite, /cgu → /mentions-legales,
   /fr → /. Laissées en 404 : articles retirés volontairement et URL parasites ($, &).
+- 2026-12-07 · Claude (brief « plan 1re page » de l'utilisateur, phase 1) · /pentest-paris :
+  chiffres ANSSI non sourcés retirés (« +37 % en 2023 » dans l'intro, « 37 % des incidents
+  majeurs en Île-de-France » et secteurs « les plus ciblés »), « cible numéro un » remplacé
+  par « cible privilégiée ». Articles (copie src/content/blog-articles.json, à reporter dans
+  la base via l'admin) : ancre « certification ISO 27001 » vers /iso27001 dans l'article DdA,
+  ancre « accompagnement à la conformité NIS2 » vers /nis2 et lien vers l'espace NIS2 de
+  l'ANSSI (messervices.cyber.gouv.fr/nis2) dans l'article entité essentielle ou importante.
