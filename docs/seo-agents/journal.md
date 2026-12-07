@@ -210,3 +210,9 @@ Une entrée par action publiée ou proposée, la plus récente en haut :
   3 à 7 jours. FAQ de /pentest-externe (flash « 1 à 2 jours » corrigé), FAQ de /audit
   (« 2 à 5 jours » remplacé), FAQ de /pentest-paris (externe ajouté ; pentest web aligné sur
   /pentest-web au lieu de « 5 à 10 jours »).
+- 2026-12-07 · Claude (récapitulatif « plan 1re page » de l'utilisateur) · /nis2 : état de la
+  transposition mis à jour d'après le dossier législatif de l'Assemblée nationale (Sénat
+  12/03/2025, Assemblée 17/11/2026 avec modifications, CMP convoquée le 24/11/2026, pas
+  d'adoption définitive ni de promulgation au 07/12/2026), dans le guide et la FAQ. Liens
+  sortants ajoutés vers le dossier législatif et vers l'espace NIS2 de l'ANSSI. À revoir dès
+  l'issue de la CMP.

@@ -1,5 +1,6 @@
 // Page pilier NIS2 (J3.1) — requête principale : « conformité nis2 ».
-// Faits datés : directive (UE) 2022/2555 ; état de la transposition française au 26/10/2026.
+// Faits datés : directive (UE) 2022/2555 ; état de la transposition française au 07/12/2026
+// (dossier législatif de l'Assemblée nationale : adoption le 17/11/2026, CMP convoquée le 24/11/2026).
 
 export default {
   slug: 'nis2',
@@ -7,7 +8,7 @@ export default {
   path: '/nis2',
   name: 'NIS2',
   service: 'NIS2',
-  updated: '2026-10-26',
+  updated: '2026-12-07',
   guideTitle: 'Conformité NIS2 : le guide complet pour les dirigeants et les RSSI',
   intro:
     'La directive NIS2 élargit les obligations de cybersécurité à des milliers d’organisations françaises qui n’étaient pas concernées par la première directive NIS. Ce guide fait le point sur le texte, l’état de sa transposition en France, les critères pour savoir si vous êtes concerné, les mesures exigées et la manière de s’y préparer sans attendre la loi.',
@@ -27,11 +28,11 @@ export default {
     {
       id: 'nis2-france',
       title: 'Où en est la transposition de NIS2 en France ?',
-      html: `<p>En France, la transposition passe par le <strong>projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité</strong>, dit « loi Résilience ». Il a été adopté par le Sénat en première lecture le 12 mars 2025, puis examiné par une commission spéciale de l’Assemblée nationale, qui a établi son texte le 10 septembre 2025.</p>
-<p>Au 26 octobre 2026, la loi n’est pas encore définitivement adoptée : son examen en séance publique, prévu début octobre 2026, a été retiré de l’ordre du jour. Les obligations NIS2 ne sont donc pas encore opposables en droit français, et plusieurs modalités (seuils précis, délais de mise en conformité) seront fixées par des décrets d’application.</p>
+      html: `<p>En France, la transposition passe par le <strong>projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité</strong>, dit « loi Résilience ». Il a été adopté par le Sénat en première lecture le 12 mars 2025, puis adopté avec modifications par l’Assemblée nationale le 17 novembre 2026. Les deux chambres ayant voté des textes différents, une commission mixte paritaire a été convoquée le 24 novembre 2026 pour établir un texte commun (<a href="https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N50731" target="_blank" rel="noopener">dossier législatif de l’Assemblée nationale</a>).</p>
+<p>Au 7 décembre 2026, la loi n’est pas encore définitivement adoptée ni promulguée. Les obligations NIS2 ne sont donc pas encore opposables en droit français, et plusieurs modalités (seuils précis, délais de mise en conformité) seront fixées par des décrets d’application.</p>
 <p>Ce retard ne doit pas être lu comme un sursis :</p>
 <ul>
-<li>l’ANSSI a publié le <strong>ReCyF</strong>, son référentiel de cybersécurité destiné aux entités régulées, qui donne une idée précise des mesures attendues ;</li>
+<li>l’ANSSI a publié le <strong>ReCyF</strong>, son référentiel de cybersécurité destiné aux entités régulées, qui donne une idée précise des mesures attendues (voir <a href="https://messervices.cyber.gouv.fr/nis2" target="_blank" rel="noopener">l’espace NIS2 de l’ANSSI</a>, qui propose aussi un test d’éligibilité) ;</li>
 <li>vos clients soumis à NIS2 dans d’autres États membres, ou qui anticipent la loi française, vous demandent déjà des garanties contractuelles ;</li>
 <li>les mesures exigées prennent des mois à déployer (analyse de risques, sauvegardes, gestion des accès, plan de crise) : les commencer après la promulgation, c’est démarrer en retard.</li>
 </ul>`,
@@ -109,7 +110,7 @@ export default {
     {
       question: 'NIS2 est-elle déjà applicable en France ?',
       answer:
-        'Pas encore. Au 26 octobre 2026, la loi de transposition (projet de loi « Résilience ») n’est pas définitivement adoptée et ses décrets d’application ne sont pas publiés. Les mesures attendues sont toutefois connues (directive et ReCyF de l’ANSSI) et les donneurs d’ordre les exigent déjà de leurs fournisseurs.',
+        'Pas encore. Au 7 décembre 2026, la loi de transposition (projet de loi « Résilience ») a été votée par le Sénat puis par l’Assemblée nationale, mais n’est pas définitivement adoptée et ses décrets d’application ne sont pas publiés. Les mesures attendues sont toutefois connues (directive et ReCyF de l’ANSSI) et les donneurs d’ordre les exigent déjà de leurs fournisseurs.',
     },
     {
       question: 'Comment savoir si mon entreprise est concernée par NIS2 ?',
