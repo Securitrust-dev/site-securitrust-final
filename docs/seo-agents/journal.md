@@ -205,3 +205,8 @@ Une entrée par action publiée ou proposée, la plus récente en haut :
   la base via l'admin) : ancre « certification ISO 27001 » vers /iso27001 dans l'article DdA,
   ancre « accompagnement à la conformité NIS2 » vers /nis2 et lien vers l'espace NIS2 de
   l'ANSSI (messervices.cyber.gouv.fr/nis2) dans l'article entité essentielle ou importante.
+- 2026-12-07 · Claude (demande explicite de l'utilisateur, gel levé pour ce point) · durées
+  alignées sur les valeurs validées : diagnostic flash 3 à 5 jours, test d'intrusion externe
+  3 à 7 jours. FAQ de /pentest-externe (flash « 1 à 2 jours » corrigé), FAQ de /audit
+  (« 2 à 5 jours » remplacé), FAQ de /pentest-paris (externe ajouté ; pentest web aligné sur
+  /pentest-web au lieu de « 5 à 10 jours »).

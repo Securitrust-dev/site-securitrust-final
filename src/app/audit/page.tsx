@@ -31,7 +31,7 @@ const FAQ_ITEMS = [
   },
   {
     question: 'Combien de temps dure un audit cybersécurité complet ?',
-    answer: 'Selon le périmètre : 2 à 5 jours pour un audit flash ou technique ciblé, 1 à 3 semaines pour un audit complet technique + organisationnel, 1 à 3 mois pour un audit de conformité ISO 27001 ou NIS2. SecuriTrust adapte la durée à vos besoins et votre budget.',
+    answer: 'Selon le périmètre : 3 à 5 jours pour un diagnostic flash, 3 à 7 jours pour un test d\'intrusion externe, 1 à 3 semaines pour un audit complet technique + organisationnel, 1 à 3 mois pour un audit de conformité ISO 27001 ou NIS2. SecuriTrust adapte la durée à vos besoins et votre budget.',
   },
   {
     question: 'Quels livrables sont fournis après un audit ?',
@@ -47,7 +47,7 @@ const AUDITS = [
   {
     href: '/audit-flash',
     title: 'Audit Flash',
-    badge: 'Rapide — 1 à 2 jours',
+    badge: 'Rapide — 3 à 5 jours',
     badgeColor: 'orange',
     desc: 'Diagnostic express de votre posture sécurité. Identification des risques critiques et recommandations prioritaires. Idéal avant un audit complet ou en urgence.',
     tags: ['Diagnostic rapide', 'Risques critiques', 'Décision CEO/DSI'],
