@@ -77,6 +77,8 @@ export function organizationNode() {
         '@type': 'EducationalOccupationalCredential',
         name: 'Qualification PASSI (Prestataire d’audit de la sécurité des systèmes d’information) : tests d’intrusion et audit de configuration',
         credentialCategory: 'Qualification',
+        // Liste ANSSI des prestataires qualifiés : niveau substantiel, décision n° 4223, du 27/10/2026 au 27/10/2029.
+        description: 'Niveau substantiel, décision de qualification n° 4223, valable du 27 octobre 2026 au 27 octobre 2029.',
         recognizedBy: { '@type': 'GovernmentOrganization', name: 'ANSSI', url: 'https://cyber.gouv.fr/' },
       },
       ...['ISO 27001 Lead Auditor', 'ISO 27001 Lead Implementer', 'CISSP', 'CISM', 'CISA', 'OSCP', 'CEH', 'EBIOS Risk Manager', 'CRTE', 'CRTP'].map(

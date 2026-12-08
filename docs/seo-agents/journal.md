@@ -231,3 +231,7 @@ Une entrée par action publiée ou proposée, la plus récente en haut :
   consultants) · ajoutées sur /certifications (texte, sans logo) et au schéma Organization ;
   llms.txt déjà cohérent. L'utilisateur confirme que SecuriTrust figure dans l'annuaire ANSSI
   des prestataires qualifiés PASSI avec un lien vers le site.
+- 2026-12-08 · Claude (capture de la liste ANSSI des prestataires qualifiés fournie par
+  l'utilisateur) · PASSI : niveau substantiel, tests d'intrusion et audit de configuration,
+  du 27/10/2026 au 27/10/2029, décision n° 4223. llms.txt corrigé (« depuis novembre 2026 »
+  était inexact), précision ajoutée sur /certifications et dans le schéma Organization.
