@@ -119,5 +119,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.6,
   }));
 
-  return [...sitemapEntries, ...casEntries, ...categoryEntries, ...articleEntries];
+  // Catégories du blog retirées du plan du site le 08/12/2026 (noindex, contenu quasi dupliqué de /articles).
+  void categoryEntries;
+  return [...sitemapEntries, ...casEntries, ...articleEntries];
 }

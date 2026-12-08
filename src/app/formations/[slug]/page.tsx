@@ -16,7 +16,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const formation = getFormationBySlug(slug);
   if (!formation) return { title: 'Formation introuvable' };
   return {
-    title: formation.title,
+    title: `Formation ${formation.title}`,
     description: META_DESCRIPTIONS[`/formations/${slug}`] ?? formation.shortDescription,
     alternates: { canonical: `https://www.securitrust.fr/formations/${slug}` },
   };

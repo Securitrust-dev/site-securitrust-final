@@ -59,7 +59,8 @@ export function organizationNode() {
     },
     priceRange: '€€€',
     areaServed: { '@type': 'Country', name: 'France' },
-    sameAs: [NAP.linkedin],
+    // Profils officiels : LinkedIn et fiche Google (identifiant cid relevé le 08/12/2026).
+    sameAs: [NAP.linkedin, 'https://maps.google.com/?cid=13655470689487197919'],
     knowsAbout: [
       'Test d’intrusion',
       'RSSI externalisé',
@@ -71,9 +72,17 @@ export function organizationNode() {
       'RGPD',
       'EBIOS Risk Manager',
     ],
-    hasCredential: ['ISO 27001 Lead Auditor', 'ISO 27001 Lead Implementer', 'OSCP', 'CEH', 'EBIOS Risk Manager', 'CRTE', 'CRTP'].map(
-      (name) => ({ '@type': 'EducationalOccupationalCredential', name }),
-    ),
+    hasCredential: [
+      {
+        '@type': 'EducationalOccupationalCredential',
+        name: 'Qualification PASSI (Prestataire d’audit de la sécurité des systèmes d’information) : tests d’intrusion et audit de configuration',
+        credentialCategory: 'Qualification',
+        recognizedBy: { '@type': 'GovernmentOrganization', name: 'ANSSI', url: 'https://cyber.gouv.fr/' },
+      },
+      ...['ISO 27001 Lead Auditor', 'ISO 27001 Lead Implementer', 'OSCP', 'CEH', 'EBIOS Risk Manager', 'CRTE', 'CRTP'].map(
+        (name) => ({ '@type': 'EducationalOccupationalCredential', name }),
+      ),
+    ],
   };
 }
 

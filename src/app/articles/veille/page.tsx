@@ -14,7 +14,7 @@ const URL = `${BLOG_URL}/veille`;
 const DESCRIPTION = metaDescription('/articles/veille');
 
 export const metadata: Metadata = {
-  title: { absolute: 'Veille cybersécurité — Vulnérabilités, menaces et actualités | SecuriTrust' },
+  title: { absolute: 'Veille cybersécurité : failles et menaces | SecuriTrust' },
   description: DESCRIPTION,
   alternates: { canonical: URL },
   openGraph: { title: 'Veille cybersécurité — SecuriTrust', description: DESCRIPTION, url: URL, type: 'website', images: [DEFAULT_OG_IMAGE] },

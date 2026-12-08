@@ -216,3 +216,14 @@ Une entrée par action publiée ou proposée, la plus récente en haut :
   d'adoption définitive ni de promulgation au 07/12/2026), dans le guide et la FAQ. Liens
   sortants ajoutés vers le dossier législatif et vers l'espace NIS2 de l'ANSSI. À revoir dès
   l'issue de la CMP.
+- 2026-12-08 · Claude (demande explicite de l'utilisateur, suite de l'analyse SEO et de sa
+  relecture indépendante) · PASSI : titres de /certifications, /pentest-interne, /pentest-ad,
+  descriptions de /certifications et des pages pentest non gelées, qualification ajoutée au
+  schéma Organization (hasCredential, reconnue par l'ANSSI). sameAs : fiche Google
+  (cid 13655470689487197919). llms.txt : PASSI, tarifs indicatifs publiés (au lieu de « non
+  publiés »), diagnostic flash ; CISSP/CISM/CISA laissés en attente de confirmation. Menu :
+  pentest externe, pentest interne et diagnostic flash ajoutés sous Pentest ; pied de page :
+  + pentest à Paris, externe, interne, diagnostic flash. Formations : titres accentués,
+  « Formation » en tête de la balise title. Titres raccourcis : /secteurs/retail,
+  /articles/veille. Catégories du blog en noindex et retirées du plan du site (quasi-doublons
+  de /articles).

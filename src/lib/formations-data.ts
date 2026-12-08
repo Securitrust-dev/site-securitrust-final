@@ -54,7 +54,7 @@ A l'issue de cette formation, vous serez capable de realiser un audit de securit
   },
   {
     slug: 'hacking-ethique-fondamentaux',
-    title: 'Hacking Ethique - Les Fondamentaux',
+    title: 'Hacking éthique : les fondamentaux',
     shortDescription: 'Decouvrez les bases du hacking ethique et de la securite offensive.',
     description: `Formation d'initiation au hacking ethique destinee aux debutants souhaitant comprendre les fondamentaux de la securite offensive. Vous apprendrez les methodologies de test d'intrusion, les outils essentiels (Kali Linux, Nmap, Metasploit) et les principes de la securite informatique.
 
@@ -82,7 +82,7 @@ Cette formation couvre la configuration d'un laboratoire de test, les techniques
   },
   {
     slug: 'securite-reseaux-entreprise',
-    title: 'Securite des Reseaux d\'Entreprise',
+    title: 'Sécurité des réseaux d\'entreprise',
     shortDescription: 'Protegez les infrastructures reseau de votre organisation contre les cybermenaces.',
     description: `Formation avancee sur la securite des reseaux d'entreprise. Apprenez a concevoir, deployer et maintenir une architecture reseau securisee. Couvre les firewalls, IDS/IPS, segmentation, VPN, monitoring et reponse aux incidents reseau.
 
@@ -110,7 +110,7 @@ Destinee aux administrateurs reseaux et ingenieurs securite souhaitant renforcer
   },
   {
     slug: 'rgpd-conformite-pratique',
-    title: 'RGPD & Conformite en Pratique',
+    title: 'RGPD et conformité en pratique',
     shortDescription: 'Mettez votre organisation en conformite RGPD de A a Z.',
     description: `Formation pratique sur la mise en conformite RGPD. Destinee aux DPO, responsables conformite et dirigeants, cette formation couvre l'ensemble des obligations reglementaires, de l'analyse d'impact (AIPD) a la gestion des droits des personnes concernees.
 
@@ -136,7 +136,7 @@ Inclut des templates, checklists et cas pratiques pour une mise en oeuvre immedi
   },
   {
     slug: 'reponse-incidents-forensics',
-    title: 'Reponse aux Incidents & Forensics',
+    title: 'Réponse aux incidents et forensics',
     shortDescription: 'Apprenez a detecter, analyser et repondre efficacement aux incidents de securite.',
     description: `Formation avancee couvrant l'ensemble du cycle de reponse aux incidents : preparation, detection, containment, eradication et recovery. Inclut les techniques de forensics numerique pour analyser les compromissions et preserver les preuves.
 

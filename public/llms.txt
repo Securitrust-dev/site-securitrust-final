@@ -6,7 +6,8 @@ Informations clés :
 - Fondateur et président : Jad Joumblat.
 - Plus de 100 accompagnements ISO 27001 et plus de 2 500 jours-homme de RSSI externalisé.
 - Auditeur officiel AFNOR ; consultants certifiés (Lead Auditor / Lead Implementer ISO 27001, EBIOS RM, CISSP, CISM, CISA, OSCP, CEH).
-- Les tarifs ne sont pas publiés : chaque mission est dimensionnée après un premier diagnostic.
+- Qualifié PASSI (Prestataire d'audit de la sécurité des systèmes d'information) par l'ANSSI depuis novembre 2026, pour les tests d'intrusion et l'audit de configuration.
+- Tarifs indicatifs publiés pour les tests d'intrusion (pages pentest) et le RSSI externalisé ; le devis ferme est établi après un échange de cadrage.
 
 ## Offres principales
 
@@ -20,12 +21,13 @@ Informations clés :
 - [RGPD](https://www.securitrust.fr/rgpd): mise en conformité au règlement général sur la protection des données.
 - [Analyse de risques EBIOS RM](https://www.securitrust.fr/ebios-rm): méthode de l'ANSSI.
 - [Audit de cybersécurité](https://www.securitrust.fr/audit-cybersecurite): audits organisationnels et techniques.
-- [Tests d'intrusion](https://www.securitrust.fr/pentest): pentest web, mobile, Active Directory, externe ; audit Microsoft 365.
+- [Tests d'intrusion](https://www.securitrust.fr/pentest): prestataire qualifié PASSI ; pentest web, mobile, Active Directory, externe, interne ; audit Microsoft 365.
+- [Diagnostic flash](https://www.securitrust.fr/audit-flash): évaluation rapide de la sécurité en 3 à 5 jours selon le périmètre.
 
 ## Preuves
 
 - [Cas clients](https://www.securitrust.fr/cas-clients): missions de conformité DORA, TISAX, ISO 27001, RGPD et de RSSI externalisé.
-- [Certifications](https://www.securitrust.fr/certifications): certification ISO 27001 du cabinet et certifications des consultants.
+- [Certifications](https://www.securitrust.fr/certifications): qualification PASSI de l'ANSSI, certification ISO 27001 du cabinet et certifications des consultants.
 - [Équipe](https://www.securitrust.fr/equipe): fondateur et consultants.
 
 ## Ressources

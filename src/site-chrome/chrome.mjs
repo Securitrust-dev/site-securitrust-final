@@ -30,9 +30,12 @@ export const NAV = [
     href: '/pentest',
     children: [
       { label: 'Pentest web', href: '/pentest-web' },
+      { label: 'Pentest externe', href: '/pentest-externe' },
+      { label: 'Pentest interne', href: '/pentest-interne' },
       { label: 'Pentest mobile', href: '/pentest-mobile' },
       { label: 'Pentest Active Directory', href: '/pentest-ad' },
       { label: 'Audit Microsoft 365', href: '/audit-o365' },
+      { label: 'Diagnostic flash', href: '/audit-flash' },
     ],
   },
   {
@@ -65,11 +68,15 @@ export const FOOTER_COLUMNS = [
     title: 'Pentest',
     links: [
       { label: 'Tous nos pentests', href: '/pentest' },
+      { label: 'Pentest à Paris', href: '/pentest-paris' },
       { label: 'Pentest web', href: '/pentest-web' },
+      { label: 'Pentest externe', href: '/pentest-externe' },
+      { label: 'Pentest interne', href: '/pentest-interne' },
       { label: 'Pentest mobile', href: '/pentest-mobile' },
       { label: 'Pentest Active Directory', href: '/pentest-ad' },
       { label: 'Audit Microsoft 365', href: '/audit-o365' },
       { label: 'Red Team', href: '/red-team' },
+      { label: 'Diagnostic flash', href: '/audit-flash' },
     ],
   },
   {

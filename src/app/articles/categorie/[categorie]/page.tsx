@@ -5,7 +5,7 @@ import { StaticThemeShell } from '@/components/static-theme/StaticThemeShell';
 import { BreadcrumbSchema, JsonLd } from '@/components/StructuredData';
 import { ArticleGrid, BlogNav, blogListJsonLd } from '@/components/blog/BlogIndex';
 import { CYBER_CATEGORIES } from '@/lib/articles';
-import { BLOG_URL, categoryFromSlug, categorySlug, dbCategoriesWithArticles, listBlogArticles } from '@/lib/blog';
+import { BLOG_URL, categoryFromSlug, categorySlug, listBlogArticles } from '@/lib/blog';
 import { DEFAULT_OG_IMAGE } from '@/site-chrome/og-image.mjs';
 
 type Props = { params: Promise<{ categorie: string }> };
@@ -20,7 +20,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   // Indexable seulement si la catégorie contient au moins un article indexable : les
   // actualités de veille reprises de sources anglaises sont en noindex et ne comptent pas.
   // Même règle que le sitemap (dbCategoriesWithArticles), pour que les deux concordent.
-  const indexable = (await dbCategoriesWithArticles()).includes(category);
+  // 08/12/2026 : les pages catégories reprennent l'essentiel de /articles (contenu quasi
+  // dupliqué) ; elles restent navigables mais sortent de l'index et du plan du site.
+  const indexable = false;
   const url = `${BLOG_URL}/categorie/${categorySlug(category)}`;
   const description = `Articles et veille cybersécurité « ${category} » : analyses, alertes et recommandations des experts SecuriTrust.`;
   return {
