@@ -6,7 +6,7 @@ Informations clés :
 - Fondateur et président : Jad Joumblat.
 - Plus de 100 accompagnements ISO 27001 et plus de 2 500 jours-homme de RSSI externalisé.
 - Auditeur officiel AFNOR ; consultants certifiés (Lead Auditor / Lead Implementer ISO 27001, EBIOS RM, CISSP, CISM, CISA, OSCP, CEH).
-- Qualifié PASSI (Prestataire d'audit de la sécurité des systèmes d'information) par l'ANSSI au niveau substantiel, du 27 octobre 2026 au 27 octobre 2029 (décision de qualification n° 4223), pour les tests d'intrusion et l'audit de configuration.
+- Qualifié PASSI (Prestataire d'audit de la sécurité des systèmes d'information) par l'ANSSI au niveau substantiel, du 27 octobre 2026 au 27 octobre 2029 (décision de qualification n° 4223 : https://messervices.cyber.gouv.fr/visas/2026_4223_np.pdf), pour les tests d'intrusion et l'audit de configuration.
 - Tarifs indicatifs publiés pour les tests d'intrusion (pages pentest) et le RSSI externalisé ; le devis ferme est établi après un échange de cadrage.
 
 ## Offres principales

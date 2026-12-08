@@ -80,6 +80,7 @@ export function organizationNode() {
         // Liste ANSSI des prestataires qualifiés : niveau substantiel, décision n° 4223, du 27/10/2026 au 27/10/2029.
         description: 'Niveau substantiel, décision de qualification n° 4223, valable du 27 octobre 2026 au 27 octobre 2029.',
         recognizedBy: { '@type': 'GovernmentOrganization', name: 'ANSSI', url: 'https://cyber.gouv.fr/' },
+        url: 'https://messervices.cyber.gouv.fr/visas/2026_4223_np.pdf',
       },
       ...['ISO 27001 Lead Auditor', 'ISO 27001 Lead Implementer', 'CISSP', 'CISM', 'CISA', 'OSCP', 'CEH', 'EBIOS Risk Manager', 'CRTE', 'CRTP'].map(
         (name) => ({ '@type': 'EducationalOccupationalCredential', name }),

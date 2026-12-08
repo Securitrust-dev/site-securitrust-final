@@ -235,3 +235,4 @@ Une entrée par action publiée ou proposée, la plus récente en haut :
   l'utilisateur) · PASSI : niveau substantiel, tests d'intrusion et audit de configuration,
   du 27/10/2026 au 27/10/2029, décision n° 4223. llms.txt corrigé (« depuis novembre 2026 »
   était inexact), précision ajoutée sur /certifications et dans le schéma Organization.
+  Lien vers la décision n° 4223 (messervices.cyber.gouv.fr/visas/2026_4223_np.pdf, vérifié) ajouté sur /certifications, dans le schéma et llms.txt.

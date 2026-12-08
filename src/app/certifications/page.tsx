@@ -70,8 +70,11 @@ export default function CertificationsPage() {
               <h3 style={{ fontSize: 20, marginBottom: 8 }}>PASSI — Prestataire d&apos;audit de la sécurité des systèmes d&apos;information</h3>
               <p>
                 SecuriTrust est qualifié PASSI par l&apos;Agence nationale de la sécurité des systèmes d&apos;information (ANSSI)
-                pour les {PASSI_SCOPES}, au niveau substantiel, du 27 octobre 2026 au 27 octobre 2029 (décision de
-                qualification n° 4223, publiée dans la liste des prestataires qualifiés de l&apos;ANSSI).
+                pour les {PASSI_SCOPES}, au niveau substantiel, du 27 octobre 2026 au 27 octobre 2029 (
+                <a href="https://messervices.cyber.gouv.fr/visas/2026_4223_np.pdf" target="_blank" rel="noopener" style={{ color: 'var(--cyan)' }}>
+                  décision de qualification n° 4223
+                </a>
+                , publiée dans la liste des prestataires qualifiés de l&apos;ANSSI).
               </p>
             </div>
           </article>
