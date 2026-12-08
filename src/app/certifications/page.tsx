@@ -54,7 +54,7 @@ export default function CertificationsPage() {
           <p className="hero-sub">
             Notre niveau d&apos;exigence se vérifie. SecuriTrust est qualifié PASSI par l&apos;ANSSI, et le cabinet et ses
             consultants s&apos;appuient sur des référentiels reconnus, de la conformité (ISO 27001, HDS, RGPD) à la sécurité
-            offensive (OSCP, CEH, PNPT, CRTP, CRTE).
+            offensive (OSCP, CEH, PNPT, CRTP, CRTE), en passant par la gouvernance (CISSP, CISM, CISA).
           </p>
         </div>
       </section>
@@ -94,6 +94,11 @@ export default function CertificationsPage() {
             <p>Certifications individuelles mobilisées sur vos missions de conformité et de pentest.</p>
           </div>
           <BadgeGrid items={CONSULTANTS} />
+          <p style={{ marginTop: 24 }}>
+            Également détenues par des consultants de l&apos;équipe : <strong>CISSP</strong> (ISC2),{' '}
+            <strong>CISM</strong> et <strong>CISA</strong> (ISACA), pour la gouvernance, le management et l&apos;audit
+            de la sécurité des systèmes d&apos;information.
+          </p>
         </div>
       </section>
 

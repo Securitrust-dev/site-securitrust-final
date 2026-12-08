@@ -79,7 +79,7 @@ export function organizationNode() {
         credentialCategory: 'Qualification',
         recognizedBy: { '@type': 'GovernmentOrganization', name: 'ANSSI', url: 'https://cyber.gouv.fr/' },
       },
-      ...['ISO 27001 Lead Auditor', 'ISO 27001 Lead Implementer', 'OSCP', 'CEH', 'EBIOS Risk Manager', 'CRTE', 'CRTP'].map(
+      ...['ISO 27001 Lead Auditor', 'ISO 27001 Lead Implementer', 'CISSP', 'CISM', 'CISA', 'OSCP', 'CEH', 'EBIOS Risk Manager', 'CRTE', 'CRTP'].map(
         (name) => ({ '@type': 'EducationalOccupationalCredential', name }),
       ),
     ],

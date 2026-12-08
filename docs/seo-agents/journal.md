@@ -227,3 +227,7 @@ Une entrée par action publiée ou proposée, la plus récente en haut :
   « Formation » en tête de la balise title. Titres raccourcis : /secteurs/retail,
   /articles/veille. Catégories du blog en noindex et retirées du plan du site (quasi-doublons
   de /articles).
+- 2026-12-08 · Claude (confirmation de l'utilisateur : CISSP, CISM et CISA détenues par des
+  consultants) · ajoutées sur /certifications (texte, sans logo) et au schéma Organization ;
+  llms.txt déjà cohérent. L'utilisateur confirme que SecuriTrust figure dans l'annuaire ANSSI
+  des prestataires qualifiés PASSI avec un lien vers le site.
