@@ -48,6 +48,7 @@ export const NAV = [
       { label: 'TISAX', href: '/tisax' },
       { label: 'RGPD', href: '/rgpd' },
       { label: 'DORA', href: '/dora' },
+      { label: 'Part-IS (aviation)', href: '/part-is' },
     ],
   },
   {
@@ -88,6 +89,7 @@ export const FOOTER_COLUMNS = [
       { label: 'TISAX', href: '/tisax' },
       { label: 'RGPD', href: '/rgpd' },
       { label: 'DORA', href: '/dora' },
+      { label: 'Part-IS (aviation)', href: '/part-is' },
       { label: 'RSSI externalisé', href: '/rssi-externalise' },
     ],
   },

@@ -42,6 +42,7 @@ export const META_DESCRIPTIONS = {
 
   // Pages piliers de conformité (landing pages statiques)
   '/nis2': 'Conformité NIS2 : êtes-vous entité essentielle ou importante, quelles mesures, quels délais de notification ? Guide à jour et accompagnement par SecuriTrust.',
+  '/part-is': 'Part-IS (UE 2022/1645 et 2023/203) : SGSI, analyse de risques, notification sous 72 h, manuel ISMM. Guide et accompagnement des organismes de l’aviation.',
   '/dora': 'Conformité DORA : registre d’informations, notification des incidents, tests d’intrusion et TLPT, clauses de l’article 30. Guide et accompagnement SecuriTrust.',
   '/iso27001': 'Certification ISO 27001:2022 : périmètre, analyse de risques, 93 mesures de l’annexe A, SMSI et audit de certification. Accompagnement de bout en bout.',
   '/hds': 'Certification HDS des hébergeurs de données de santé : référentiel v2.0 aligné sur ISO 27001:2022, exigences de souveraineté et préparation à l’audit.',

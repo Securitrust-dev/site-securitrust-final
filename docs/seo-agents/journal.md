@@ -236,3 +236,13 @@ Une entrée par action publiée ou proposée, la plus récente en haut :
   du 27/10/2026 au 27/10/2029, décision n° 4223. llms.txt corrigé (« depuis novembre 2026 »
   était inexact), précision ajoutée sur /certifications et dans le schéma Organization.
   Lien vers la décision n° 4223 (messervices.cyber.gouv.fr/visas/2026_4223_np.pdf, vérifié) ajouté sur /certifications, dans le schéma et llms.txt.
+- 2026-12-08 · Claude (demande explicite de l'utilisateur) · nouvelle page /part-is sur le
+  modèle de /dora : landing statique public/part-is.html (hero, formulaire de rappel
+  data-service « Part-IS », sections, CTA) + guide pilier src/site-chrome/pillars/part-is.mjs
+  (7 sections, 7 questions FAQ, sans auteur nommé). Faits vérifiés le 08/12/2026 : règlements
+  (UE) 2022/1645 (16/10/2025) et 2023/203 (22/02/2026), IS.I.OR.200 à 260, notification sous
+  72 h, dérogation IS.I.OR.200(e), DSAC autorité compétente. Branchements (zones protégées,
+  nécessaires à une page statique) : csp.mjs STATIC_PAGES et rewrite next.config.js ; plan du
+  site, meta, menu Gouvernance, pied de page, llms.txt, knowsAbout du schéma Organization.
+  Aucun client cité, aucun tarif. Requêtes visées : « part-is », « conformité part-is »,
+  « part-is aviation », « accompagnement part-is ».

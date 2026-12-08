@@ -71,6 +71,7 @@ export function organizationNode() {
       'TISAX',
       'RGPD',
       'EBIOS Risk Manager',
+      'Part-IS (sécurité de l’information dans l’aviation civile)',
     ],
     hasCredential: [
       {

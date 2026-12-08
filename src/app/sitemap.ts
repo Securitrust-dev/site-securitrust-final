@@ -31,6 +31,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     '/equipe',
     '/certifications',
     '/dora',
+    '/part-is',
     '/dpa-rgpd',
     '/dpo-externalise',
     '/ebios-rm',

@@ -154,6 +154,7 @@ const nextConfig = {
       afterFiles: [
         { source: '/iso27001', destination: '/iso27001.html' },
         { source: '/nis2', destination: '/nis2.html' },
+        { source: '/part-is', destination: '/part-is.html' },
         { source: '/hds', destination: '/hds.html' },
         { source: '/tisax', destination: '/tisax.html' },
         { source: '/audit-o365', destination: '/audit-o365.html' },

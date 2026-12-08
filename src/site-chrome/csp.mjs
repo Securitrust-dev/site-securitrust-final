@@ -96,6 +96,7 @@ export function buildCsp({ nonce, hashes = [], dev = false } = {}) {
 // avec la CSP à nonce du middleware (public/index.html reste dans le dépôt, /index.html redirige).
 export const STATIC_PAGES = {
   '/dora': 'dora.html',
+  '/part-is': 'part-is.html',
   '/iso27001': 'iso27001.html',
   '/nis2': 'nis2.html',
   '/hds': 'hds.html',

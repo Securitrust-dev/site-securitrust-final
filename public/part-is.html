@@ -1,0 +1,1330 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Conformité Part-IS : accompagnement aviation | SecuriTrust</title>
+<meta name="description" content="Part-IS (UE 2022/1645 et 2023/203) : SGSI, analyse de risques, notification sous 72 h, manuel ISMM. Guide et accompagnement des organismes de l’aviation." />
+<meta name="theme-color" content="#0a0a0a" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Conformité Part-IS — Sécurité de l’information dans l’aviation | SecuriTrust" />
+<meta property="og:description" content="Organismes de l’aviation civile : système de management de la sécurité de l’information, analyse de risques, notification des incidents à la DSAC. SecuriTrust vous accompagne." />
+<meta property="og:locale" content="fr_FR" />
+<meta property="og:url" content="https://www.securitrust.fr/part-is" />
+<meta property="og:site_name" content="SecuriTrust" />
+<meta property="og:image" content="https://www.securitrust.fr/og/home.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Conformité Part-IS — Sécurité de l’information dans l’aviation | SecuriTrust" />
+<meta name="twitter:description" content="Organismes de l’aviation civile : système de management de la sécurité de l’information, analyse de risques, notification des incidents à la DSAC. SecuriTrust vous accompagne." />
+<meta name="twitter:image" content="https://www.securitrust.fr/og/home.jpg" />
+
+<link rel="canonical" href="https://www.securitrust.fr/part-is" />
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+
+<!-- Structured data - Service -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Mise en conformité Part-IS",
+  "provider": { "@id": "https://www.securitrust.fr/#organization" },
+  "areaServed": "FR",
+  "serviceType": "Mise en conformité Part-IS (sécurité de l’information, aviation civile)",
+  "description": "Accompagnement à la conformité Part-IS (règlement délégué (UE) 2022/1645 et règlement d’exécution (UE) 2023/203) : analyse des risques, système de management de la sécurité de l’information, manuel ISMM, gestion et notification des incidents."
+}
+</script>
+
+<!-- Structured data - Breadcrumb (généré depuis le fil d'Ariane visible) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://www.securitrust.fr/" },
+    { "@type": "ListItem", "position": 2, "name": "Conformité", "item": "https://www.securitrust.fr/gouvernance-conformite" },
+    { "@type": "ListItem", "position": 3, "name": "Part-IS", "item": "https://www.securitrust.fr/part-is" }
+  ]
+}
+</script>
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- Polices non bloquantes : le texte s'affiche aussitôt en police de repli (display=swap). -->
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" id="font-css">
+<script>document.getElementById('font-css').rel='stylesheet'</script>
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap"></noscript>
+
+<style>
+  :root {
+    /* charte /rssi-externalise */
+    --bg: #04060e;
+    --bg-raised: #070e1c;
+    --bg-card: #0a1326;
+    --border: rgba(255, 255, 255, 0.09);
+    --border-strong: rgba(128, 172, 225, 0.22);
+    --blue: #80ace1;
+    --blue-soft: #80ace1;
+    --green: #80ace1;
+    --orange-a: #a6c5ea;
+    --orange-b: #80ace1;
+    --text: #e8f0fb;
+    --muted: #dbe2ea;
+    --muted-2: #b4bfcc;
+  }
+
+  * { box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    margin: 0;
+    background: var(--bg) linear-gradient(180deg, #060c18, #04070f 55%) fixed;
+    color: var(--text);
+    font-family: 'Inter', -apple-system, 'Segoe UI', sans-serif;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a { color: inherit; text-decoration: none; }
+
+  .container {
+    width: min(1160px, calc(100% - 48px));
+    margin: 0 auto;
+  }
+
+  h1, h2, h3 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 600;
+    margin: 0;
+    letter-spacing: -0.02em;
+  }
+
+  .mono {
+    font-family: 'JetBrains Mono', monospace;
+    letter-spacing: 0.02em;
+  }
+
+  /* ---------- Header ---------- */
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 30;
+    background: rgba(5, 7, 13, 0.82);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+  }
+
+  .nav {
+    min-height: 76px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+  }
+
+  .logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #fff;
+  }
+
+  .logo-svg { height: 26px; width: 26px; flex-shrink: 0; }
+  .footer-logo-svg { height: 22px; width: 22px; }
+
+  .logo-img {
+    height: 30px;
+    width: auto;
+    display: block;
+  }
+
+  .footer-logo-img { height: 26px; }
+
+  .logo .accent { color: var(--blue-soft); }
+
+  .logo svg { flex-shrink: 0; }
+
+  .nav-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 18px;
+    border-radius: 8px;
+    background: var(--bg-card);
+    border: 1px solid var(--border-strong);
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--text);
+    transition: border-color 0.2s, background 0.2s;
+  }
+
+  .nav-link:hover { border-color: var(--blue-soft); background: var(--bg-raised); }
+
+
+  .nav {
+    min-height: 76px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+  }
+
+  .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex: 1;
+    justify-content: center;
+    font-size: 0.92rem;
+  }
+
+  .nav-links > a, .nav-item > button {
+    padding: 8px 14px;
+    border-radius: 8px;
+    color: var(--muted);
+    font-family: inherit;
+    font-size: 0.92rem;
+    font-weight: 500;
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    transition: color 0.2s, background 0.2s;
+  }
+
+  .nav-links > a:hover, .nav-item:hover > button {
+    color: #fff;
+    background: rgba(128, 172, 225, 0.08);
+  }
+
+  .nav-item { position: relative; }
+
+  .nav-item .caret { font-size: 0.65rem; transition: transform 0.2s; }
+  .nav-item:hover .caret { transform: rotate(180deg); }
+
+  .nav-dropdown {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    margin-top: 6px;
+    min-width: 240px;
+    padding: 8px;
+    background: var(--bg-card);
+    border: 1px solid var(--border-strong);
+    border-radius: 12px;
+    box-shadow: 0 20px 40px -12px rgba(0,0,0,0.6);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(4px);
+    transition: opacity 0.15s, transform 0.15s, visibility 0.15s;
+    z-index: 40;
+  }
+
+  .nav-item:hover .nav-dropdown,
+  .nav-item:focus-within .nav-dropdown {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+
+  .nav-dropdown a {
+    display: block;
+    padding: 10px 12px;
+    border-radius: 8px;
+    color: #d7deea;
+    font-size: 0.88rem;
+    transition: background 0.15s, color 0.15s;
+  }
+
+  .nav-dropdown a:hover { background: var(--bg-raised); color: #fff; }
+
+  .nav-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 20px;
+    border-radius: 999px;
+    background: var(--blue-soft);
+    color: #0a1420;
+    font-weight: 600;
+    font-size: 0.9rem;
+    white-space: nowrap;
+  }
+
+  .nav-cta .dot {
+    width: 6px; height: 6px; border-radius: 50%;
+    background: #0a1420;
+  }
+
+  .nav-cta:hover { background: #80ace1; }
+
+  @media (max-width: 980px) {
+    .nav-links { display: none; }
+  }
+
+  /* ---------- Hero ---------- */
+  .hero {
+    position: relative;
+    padding: 84px 0 76px;
+    overflow: hidden;
+    background:
+      radial-gradient(900px 500px at 12% -10%, rgba(128, 172, 225, 0.20), transparent 60%),
+      radial-gradient(700px 420px at 100% 0%, rgba(128, 172, 225, 0.08), transparent 55%),
+      var(--bg);
+    border-bottom: 1px solid var(--border);
+  }
+
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 56px;
+    align-items: start;
+  }
+
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    margin-bottom: 18px;
+    font-family: ui-monospace, 'SF Mono', 'SFMono-Regular', Menlo, Consolas, monospace;
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    color: var(--blue);
+    text-transform: uppercase;
+  }
+
+  .eyebrow .dot {
+    width: 6px; height: 6px; border-radius: 50%;
+    background: var(--green);
+    box-shadow: 0 0 8px var(--green);
+  }
+
+  h1 {
+    font-size: clamp(2.1rem, 4vw, 3.15rem);
+    line-height: 1.12;
+    color: #fff;
+  }
+
+  h1 .hl { color: var(--blue-soft); }
+
+  .hero-define {
+    margin: 18px 0 0;
+    max-width: 560px;
+    font-size: 0.95rem;
+    color: var(--muted-2);
+  }
+
+  .hero-lede {
+    max-width: 560px;
+    margin: 14px 0 30px;
+    font-size: 1.08rem;
+    color: var(--muted);
+  }
+
+  .hero-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+    margin-top: 30px;
+    font-size: 0.87rem;
+    color: var(--muted);
+  }
+
+  .hero-meta span { display: inline-flex; align-items: center; gap: 8px; }
+  .hero-meta strong { color: var(--text); font-weight: 600; }
+
+  .hero-dirigeants {
+    margin: 28px 0 30px;
+    padding: 22px 24px;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+  }
+
+  .hero-dirigeants-label {
+    margin: 0 0 16px;
+    font-size: 0.76rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--blue-soft);
+  }
+
+  .hero-dirigeants-item {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    padding: 13px 0;
+    border-top: 1px solid var(--border);
+    font-size: 0.92rem;
+  }
+
+  .hero-dirigeants-item:first-of-type { border-top: none; padding-top: 0; }
+
+  .hero-dirigeants-item strong { color: var(--text); font-weight: 600; }
+  .hero-dirigeants-item span { color: var(--muted); font-size: 0.88rem; }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 15px 24px;
+    border-radius: 12px;
+    font-weight: 600;
+    font-size: 0.96rem;
+    border: none;
+    cursor: pointer;
+  }
+
+  .btn-primary {
+    background: linear-gradient(135deg, var(--orange-a), var(--orange-b));
+    color: #0b1526;
+    box-shadow: 0 12px 28px -12px rgba(128, 172, 225, 0.55);
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+
+  .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 16px 32px -12px rgba(128, 172, 225, 0.65); }
+
+  .btn:focus-visible {
+    outline: 2px solid var(--blue-soft);
+    outline-offset: 3px;
+  }
+
+  /* contact card */
+  .contact-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-strong);
+    border-radius: 16px;
+    padding: 30px;
+  }
+
+  .contact-card h2 {
+    font-size: 1.15rem;
+    color: #fff;
+    margin-bottom: 20px;
+  }
+
+  .field { margin-bottom: 16px; }
+
+  .field label {
+    display: block;
+    margin-bottom: 7px;
+    font-size: 0.82rem;
+    color: var(--muted);
+  }
+
+  .field input, .field select {
+    width: 100%;
+    padding: 12px 14px;
+    background: var(--bg-raised);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    color: var(--text);
+    font-family: inherit;
+    font-size: 0.92rem;
+  }
+
+  .field input::placeholder { color: var(--muted-2); }
+  .field input:focus, .field select:focus { outline: none; border-color: var(--blue-soft); }
+
+  .contact-card .btn-primary { width: 100%; justify-content: center; margin-top: 6px; }
+
+  .contact-foot {
+    margin-top: 14px;
+    text-align: center;
+    font-size: 0.78rem;
+    color: var(--muted-2);
+  }
+
+  /* ---------- Sections ---------- */
+  section { padding: 84px 0; }
+
+  .section-intro { max-width: 660px; margin-bottom: 40px; }
+
+  .section-intro h2 { font-size: clamp(1.6rem, 2.6vw, 2.1rem); color: #fff; margin-bottom: 12px; }
+  .section-intro p { margin: 0; color: var(--muted); font-size: 1.02rem; }
+
+  /* numbered cards */
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+
+  .card {
+    padding: 30px;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    transition: border-color 0.2s;
+  }
+
+  .card:hover { border-color: var(--border-strong); }
+
+  .num {
+    display: inline-flex;
+    width: 38px; height: 38px;
+    align-items: center; justify-content: center;
+    margin-bottom: 18px;
+    border-radius: 9px;
+    background: rgba(128, 172, 225, 0.12);
+    border: 1px solid rgba(128, 172, 225, 0.28);
+    color: var(--blue-soft);
+    font-family: 'JetBrains Mono', monospace;
+    font-weight: 500;
+    font-size: 0.92rem;
+  }
+
+  h3 { font-size: 1.08rem; color: #fff; margin-bottom: 9px; }
+  .card p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+
+  /* two-column panels */
+  .highlight { background: var(--bg-raised); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+
+  .two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+  }
+
+  .panel {
+    padding: 32px;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+  }
+
+  .panel h3 { margin-bottom: 6px; }
+
+  .panel ul { list-style: none; margin: 18px 0 0; padding: 0; }
+
+  .panel li {
+    display: flex;
+    gap: 12px;
+    padding: 13px 0;
+    border-bottom: 1px solid var(--border);
+    font-size: 0.94rem;
+    color: #d7deea;
+  }
+
+  .panel li:last-child { border-bottom: none; }
+
+  .panel li .ico {
+    flex-shrink: 0;
+    width: 20px; height: 20px;
+    border-radius: 50%;
+    display: inline-flex; align-items: center; justify-content: center;
+    font-size: 0.7rem;
+    margin-top: 2px;
+  }
+
+  .panel.ok li .ico { background: rgba(128, 172, 225, 0.14); color: var(--green); }
+  .panel.warn { border-color: rgba(128, 172, 225, 0.28); }
+  .panel.warn li .ico { background: rgba(128, 172, 225, 0.16); color: var(--orange-a); }
+
+  /* breadcrumb */
+  .breadcrumb {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 34px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.82rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--muted-2);
+  }
+
+  .breadcrumb a { color: var(--muted); transition: color 0.2s; }
+  .breadcrumb a:hover { color: var(--text); }
+  .breadcrumb .sep { color: var(--muted-2); }
+  .breadcrumb .current { color: var(--blue-soft); }
+
+  /* path choice buttons */
+  .path-choice {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-bottom: 40px;
+  }
+
+  .pill {
+    display: inline-flex;
+    align-items: center;
+    padding: 16px 26px;
+    border-radius: 99px;
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 600;
+    font-size: 0.98rem;
+    cursor: pointer;
+    transition: transform 0.2s, border-color 0.2s, background 0.2s;
+    white-space: nowrap;
+  }
+
+  .pill:focus-visible { outline: 2px solid var(--blue-soft); outline-offset: 3px; }
+
+  .pill-filled {
+    background: var(--blue-soft);
+    color: #0a1420;
+    box-shadow: 0 14px 30px -14px rgba(128, 172, 225, 0.55);
+  }
+
+  .pill-filled:hover { transform: translateY(-2px); background: #80ace1; }
+
+  .pill-outline {
+    background: transparent;
+    border: 1px solid var(--border-strong);
+    color: var(--text);
+  }
+
+  .pill-outline:hover { border-color: var(--blue-soft); color: #fff; }
+
+  @media (max-width: 560px) {
+    .path-choice { flex-direction: column; align-items: stretch; }
+    .pill { justify-content: center; text-align: center; }
+  }
+
+  /* CTA */
+  .cta {
+    margin: 0 auto;
+    max-width: 1160px;
+    padding: 64px 48px;
+    text-align: center;
+    background:
+      radial-gradient(600px 300px at 50% 0%, rgba(128, 172, 225, 0.18), transparent 65%),
+      var(--bg-card);
+    border: 1px solid var(--border-strong);
+    border-radius: 20px;
+  }
+
+  .cta h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); color: #fff; margin-bottom: 14px; }
+
+  .cta p {
+    max-width: 560px;
+    margin: 0 auto 28px;
+    color: var(--muted);
+    font-size: 1rem;
+  }
+
+  .cta-outer { padding: 84px 0; }
+
+  .cta-foot { margin-top: 16px; font-size: 0.82rem; color: var(--muted-2); }
+
+  /* ---------- Footer ---------- */
+  footer {
+    border-top: 1px solid var(--border);
+    padding: 36px 0;
+  }
+
+  .footer-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  .footer-row .logo { font-size: 1.05rem; }
+
+  .footer-links { display: flex; gap: 24px; font-size: 0.88rem; color: var(--muted); }
+  .footer-links a:hover { color: var(--text); }
+
+  .footer-copy {
+    margin-top: 22px;
+    padding-top: 22px;
+    border-top: 1px solid var(--border);
+    font-size: 0.82rem;
+    color: var(--muted-2);
+  }
+
+  /* ---------- Responsive ---------- */
+  @media (max-width: 900px) {
+    .hero-grid { grid-template-columns: 1fr; }
+    .cards, .two-col { grid-template-columns: 1fr; }
+    section { padding: 60px 0; }
+    .hero { padding: 56px 0; }
+    .cta { padding: 44px 26px; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    * { transition: none !important; }
+  }
+</style>
+<!-- site-chrome:pillar-schema -->
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Qu’est-ce que Part-IS ?","acceptedAnswer":{"@type":"Answer","text":"Part-IS désigne les exigences européennes de sécurité de l’information de l’aviation civile, fixées par le règlement délégué (UE) 2022/1645 et le règlement d’exécution (UE) 2023/203. Elles imposent aux organismes de gérer les risques liés à la sécurité de l’information qui peuvent avoir un impact sur la sécurité aérienne."}},{"@type":"Question","name":"Depuis quand Part-IS s’applique-t-il ?","acceptedAnswer":{"@type":"Answer","text":"Depuis le 16 octobre 2025 pour les organismes de conception et de production et les exploitants d’aérodrome (règlement 2022/1645), et depuis le 22 février 2026 pour les exploitants aériens, la maintenance, la formation, la navigation aérienne et les autorités (règlement 2023/203)."}},{"@type":"Question","name":"Qui contrôle Part-IS en France ?","acceptedAnswer":{"@type":"Answer","text":"L’autorité compétente qui surveille déjà l’organisme : en France, la Direction de la sécurité de l’aviation civile (DSAC), ou l’EASA pour les organismes qu’elle agrée directement. Elle approuve le manuel ISMM et vérifie la mise en œuvre du système de management."}},{"@type":"Question","name":"Faut-il être certifié ISO 27001 pour être conforme à Part-IS ?","acceptedAnswer":{"@type":"Answer","text":"Non. Part-IS n’exige pas de certification. Un système de management ISO 27001 est un bon point de départ, mais il doit être adapté : critère d’impact sur la sécurité aérienne, interfaces avec les autres organismes, manuel ISMM, rôles réglementaires et notification des incidents sous 72 heures."}},{"@type":"Question","name":"Quel est le délai de notification d’un incident Part-IS ?","acceptedAnswer":{"@type":"Answer","text":"Les incidents et vulnérabilités qui peuvent représenter un risque significatif pour la sécurité aérienne doivent être notifiés à l’autorité compétente dès que possible, et au plus tard 72 heures après que l’organisme en a eu connaissance, sauf circonstances exceptionnelles."}},{"@type":"Question","name":"Peut-on être exempté de Part-IS ?","acceptedAnswer":{"@type":"Answer","text":"Un organisme peut demander une dérogation à son autorité s’il démontre, par une analyse de risques documentée, que ses activités ne présentent aucun risque lié à la sécurité de l’information ayant un impact potentiel sur la sécurité aérienne. La dérogation est réexaminée lors de la surveillance et à chaque changement de périmètre."}},{"@type":"Question","name":"Qu’est-ce que le manuel ISMM ?","acceptedAnswer":{"@type":"Answer","text":"L’ISMM (Information Security Management Manual) est le manuel qui décrit le système de management de la sécurité de l’information de l’organisme : engagement signé du dirigeant responsable, politique, rôles, procédures. Il est approuvé par l’autorité compétente et peut être combiné avec d’autres manuels de l’organisme."}}],"@id":"https://www.securitrust.fr/part-is#faq"}]}</script>
+<!-- /site-chrome:pillar-schema -->
+<!-- site-chrome:schema -->
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["Organization","ProfessionalService"],"@id":"https://www.securitrust.fr/#organization","name":"SecuriTrust","url":"https://www.securitrust.fr/","logo":{"@type":"ImageObject","url":"https://www.securitrust.fr/apple-icon.png","width":180,"height":180},"image":"https://www.securitrust.fr/og-image.png","description":"Cabinet de conseil en cybersécurité à Paris : RSSI externalisé, tests d’intrusion (pentest), audits de sécurité et mise en conformité ISO 27001, NIS2, DORA, HDS, TISAX et RGPD.","foundingDate":"2016","founder":{"@type":"Person","name":"Jad Joumblat","jobTitle":"Président"},"iso6523Code":"0002:818187825","address":{"@type":"PostalAddress","streetAddress":"11 rue Saint-Didier","postalCode":"75116","addressLocality":"Paris","addressRegion":"Île-de-France","addressCountry":"FR"},"geo":{"@type":"GeoCoordinates","latitude":48.8649,"longitude":2.2856},"telephone":"+33-1-86-04-44-31","email":"expertise@securitrust.fr","contactPoint":{"@type":"ContactPoint","contactType":"customer service","telephone":"+33-1-86-04-44-31","email":"expertise@securitrust.fr","areaServed":"FR","availableLanguage":["fr","en"]},"openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"09:00","closes":"18:30"},"priceRange":"€€€","areaServed":{"@type":"Country","name":"France"},"sameAs":["https://www.linkedin.com/company/securitrust","https://maps.google.com/?cid=13655470689487197919"],"knowsAbout":["Test d’intrusion","RSSI externalisé","ISO/IEC 27001","Directive NIS2","Règlement DORA","Hébergement de données de santé (HDS)","TISAX","RGPD","EBIOS Risk Manager","Part-IS (sécurité de l’information dans l’aviation civile)"],"hasCredential":[{"@type":"EducationalOccupationalCredential","name":"Qualification PASSI (Prestataire d’audit de la sécurité des systèmes d’information) : tests d’intrusion et audit de configuration","credentialCategory":"Qualification","description":"Niveau substantiel, décision de qualification n° 4223, valable du 27 octobre 2026 au 27 octobre 2029.","recognizedBy":{"@type":"GovernmentOrganization","name":"ANSSI","url":"https://cyber.gouv.fr/"},"url":"https://messervices.cyber.gouv.fr/visas/2026_4223_np.pdf"},{"@type":"EducationalOccupationalCredential","name":"ISO 27001 Lead Auditor"},{"@type":"EducationalOccupationalCredential","name":"ISO 27001 Lead Implementer"},{"@type":"EducationalOccupationalCredential","name":"CISSP"},{"@type":"EducationalOccupationalCredential","name":"CISM"},{"@type":"EducationalOccupationalCredential","name":"CISA"},{"@type":"EducationalOccupationalCredential","name":"OSCP"},{"@type":"EducationalOccupationalCredential","name":"CEH"},{"@type":"EducationalOccupationalCredential","name":"EBIOS Risk Manager"},{"@type":"EducationalOccupationalCredential","name":"CRTE"},{"@type":"EducationalOccupationalCredential","name":"CRTP"}]},{"@type":"WebSite","@id":"https://www.securitrust.fr/#website","url":"https://www.securitrust.fr/","name":"SecuriTrust","inLanguage":"fr-FR","publisher":{"@id":"https://www.securitrust.fr/#organization"}}]}</script>
+<!-- /site-chrome:schema -->
+<!-- site-chrome:head -->
+<style id="site-chrome-css">
+/* En-tête et pied de page communs (markup : src/site-chrome/chrome.mjs).
+   Chargé par toutes les pages : layout React racine et public/*.html.
+   Tout est préfixé .sc- et redéfini explicitement pour résister aux styles
+   des différents gabarits (règles header/footer/a des landing pages, Tailwind).
+   Le préfixe :is(#sc-header, #sc-footer) doublé donne une spécificité (2,x,x) :
+   le reset global de l'app (:not(#\#):not(#\#), spécificité 2,0,0) écraserait
+   sinon marges et paddings. */
+
+:is(#sc-header, #sc-footer):is(#sc-header, #sc-footer).sc-header, :is(#sc-header, #sc-footer):is(#sc-header, #sc-footer).sc-footer {
+  /* charte /rssi-externalise */
+  --sc-bg: #04060e;
+  --sc-line: rgba(255, 255, 255, 0.09);
+  --sc-text: #e8f0fb;
+  --sc-muted: #c3ccd8;
+  --sc-accent: #80ace1;
+  font-family: var(--font-brand, 'Space Grotesk'), 'Space Grotesk', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  color: var(--sc-text);
+  -webkit-font-smoothing: antialiased;
+  box-sizing: border-box;
+}
+:is(#sc-header, #sc-footer):is(#sc-header, #sc-footer).sc-header *, :is(#sc-header, #sc-footer):is(#sc-header, #sc-footer).sc-footer * { box-sizing: border-box; }
+:is(#sc-header, #sc-footer):is(#sc-header, #sc-footer).sc-header a, :is(#sc-header, #sc-footer):is(#sc-header, #sc-footer).sc-footer a { color: inherit; text-decoration: none; }
+
+:is(#sc-header, #sc-footer):is(#sc-header, #sc-footer) .sc-wrap { width: min(1240px, calc(100% - 32px)); margin: 0 auto; }
+
+/* ---------- En-tête ---------- */
+:is(#sc-header, #sc-footer):is(#sc-header, #sc-footer).sc-header {
+  top: 0; left: 0; right: 0; z-index: 1000;
+  margin: 0; padding: 0;
+  background: rgba(5, 7, 13, 0.92);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--sc-line);
+}
+:is(#sc-header, #sc-footer):is(#sc-header, #sc-footer).sc-header--fixed { position: fixed; }
+:is(#sc-header, #sc-footer):is(#sc-header, #sc-footer).sc-header--sticky { position: sticky; }
+
+:is(#sc-header, #sc-footer):is(#sc-header, #sc-footer) .sc-bar { height: 64px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+@media (min-width: 640px) { :is(#sc-header, #sc-footer):is(#sc-header, #sc-footer) .sc-bar { height: 80px; } }
+
+:is(#sc-header, #sc-footer):is(#sc-header, #sc-footer) .sc-brand { display: inline-flex; align-items: center; flex-shrink: 0; }
+:is(#sc-header, #sc-footer):is(#sc-header, #sc-footer) .sc-brand img { display: block; height: 30px; width: auto; }
+@media (min-width: 640px) { :is(#sc-header, #sc-footer):is(#sc-header, #sc-footer) .sc-brand img { height: 34px; } }
+
+:is(#sc-header, #sc-footer):is(#sc-header, #sc-footer) .sc-nav { display: flex; align-items: center; gap: 4px; }
+:is(#sc-header, #sc-footer):is(#sc-header, #sc-footer) .sc-top {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 8px 12px; border-radius: 8px;
+  font-size: 0.9rem; font-weight: 500; white-space: nowrap; color: var(--sc-text);
+  transition: color 0.2s, background 0.2s;
+}
+:is(#sc-header, #sc-footer):is(#sc-header, #sc-footer) .sc-top:hover, :is(#sc-header, #sc-footer):is(#sc-header, #sc-footer) .sc-top:focus-visible { color: var(--sc-accent); }
+:is(#sc-header, #sc-footer):is(#sc-header, #sc-footer) .sc-has-drop::after {
+  content: ''; width: 6px; height: 6px; margin-top: -3px;
+  border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor;
+  transform: rotate(45deg); transition: transform 0.2s;
+}
+
+:is(#sc-header, #sc-footer):is(#sc-header, #sc-footer) .sc-item { position: relative; }
+:is(#sc-header, #sc-footer):is(#sc-header, #sc-footer) .sc-drop {
+  position: absolute; top: 100%; left: 0; min-width: 240px;
+  padding: 8px; margin-top: 4px;
+  background: #070e1c; border: 1px solid var(--sc-line); border-radius: 12px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+  display: none; flex-direction: column;
+}
+:is(#sc-header, #sc-footer):is(#sc-header, #sc-footer) .sc-item:hover .sc-drop, :is(#sc-header, #sc-footer):is(#sc-header, #sc-footer) .sc-item:focus-within .sc-drop { display: flex; }
+:is(#sc-header, #sc-footer):is(#sc-header, #sc-footer) .sc-item:hover .sc-has-drop::after { transform: rotate(225deg); margin-top: 3px; }
+:is(#sc-header, #sc-footer):is(#sc-header, #sc-footer) .sc-drop a { padding: 9px 12px; border-radius: 8px; font-size: 0.88rem; color: var(--sc-muted); }
+:is(#sc-header, #sc-footer):is(#sc-header, #sc-footer) .sc-drop a:hover, :is(#sc-header, #sc-footer):is(#sc-header, #sc-footer) .sc-drop a:focus-visible { background: rgba(128, 172, 225, 0.1); color: #fff; }
+
+:is(#sc-header, #sc-footer):is(#sc-header, #sc-footer) .sc-cta {
+  margin-left: 10px; padding: 10px 18px; border-radius: 12px;
+  background: linear-gradient(135deg, #a6c5ea, #80ace1); color: #0b1526 !important;
+  box-shadow: 0 8px 22px -10px rgba(128, 172, 225, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+  font-size: 0.88rem; font-weight: 600; white-space: nowrap;
+  transition: transform 0.15s, box-shadow 0.2s;
+}
+:is(#sc-header, #sc-footer):is(#sc-header, #sc-footer) .sc-cta:hover { transform: translateY(-1px); box-shadow: 0 12px 28px -10px rgba(128, 172, 225, 0.7), inset 0 1px 0 rgba(255, 255, 255, 0.25); }
+
+:is(#sc-header, #sc-footer):is(#sc-header, #sc-footer) .sc-menu-toggle { position: absolute; opacity: 0; width: 1px; height: 1px; pointer-events: none; }
+:is(#sc-header, #sc-footer):is(#sc-header, #sc-footer) .sc-burger { display: none; }
+:is(#sc-header, #sc-footer):is(#sc-header, #sc-footer) .sc-tel { display: none; }
+@media (max-width: 1199px) {
+  /* Téléphone cliquable à côté du menu (mobile, tablette). */
+  :is(#sc-header, #sc-footer):is(#sc-header, #sc-footer) .sc-tel {
+    display: inline-flex; align-items: center; gap: 8px; margin-left: auto; margin-right: -8px;
+    height: 44px; padding: 0 12px; border: 1px solid var(--sc-line); border-radius: 10px;
+    color: var(--sc-text); font-size: 0.88rem; font-weight: 600; text-decoration: none; white-space: nowrap;
+  }
+}
+@media (max-width: 400px) {
+  :is(#sc-header, #sc-footer):is(#sc-header, #sc-footer) .sc-tel { width: 44px; padding: 0; justify-content: center; }
+  :is(#sc-header, #sc-footer):is(#sc-header, #sc-footer) .sc-tel span { display: none; }
+}
+
+@media (max-width: 1199px) {
+  :is(#sc-header, #sc-footer):is(#sc-header, #sc-footer) .sc-burger {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 44px; height: 44px; border-radius: 10px; cursor: pointer;
+    border: 1px solid var(--sc-line);
+  }
+  :is(#sc-header, #sc-footer):is(#sc-header, #sc-footer) .sc-burger span, :is(#sc-header, #sc-footer):is(#sc-header, #sc-footer) .sc-burger span::before, :is(#sc-header, #sc-footer):is(#sc-header, #sc-footer) .sc-burger span::after {
+    display: block; width: 18px; height: 1.5px; background: var(--sc-text); position: relative; content: '';
+    transition: transform 0.2s, background 0.2s;
+  }
+  :is(#sc-header, #sc-footer):is(#sc-header, #sc-footer) .sc-burger span::before { position: absolute; top: -6px; }
+  :is(#sc-header, #sc-footer):is(#sc-header, #sc-footer) .sc-burger span::after { position: absolute; top: 6px; }
+  :is(#sc-header, #sc-footer):is(#sc-header, #sc-footer) .sc-menu-toggle:focus-visible + .sc-burger { outline: 2px solid var(--sc-accent); outline-offset: 2px; }
+  :is(#sc-header, #sc-footer):is(#sc-header, #sc-footer) .sc-menu-toggle:checked + .sc-burger span { background: transparent; }
+  :is(#sc-header, #sc-footer):is(#sc-header, #sc-footer) .sc-menu-toggle:checked + .sc-burger span::before { transform: translateY(6px) rotate(45deg); }
+  :is(#sc-header, #sc-footer):is(#sc-header, #sc-footer) .sc-menu-toggle:checked + .sc-burger span::after { transform: translateY(-6px) rotate(-45deg); }
+
+  :is(#sc-header, #sc-footer):is(#sc-header, #sc-footer) .sc-nav {
+    display: none; position: absolute; top: 100%; left: 0; right: 0;
+    flex-direction: column; align-items: stretch; gap: 0;
+    max-height: calc(100vh - 64px); overflow-y: auto;
+    padding: 12px 16px 24px; background: var(--sc-bg); border-bottom: 1px solid var(--sc-line);
+  }
+  :is(#sc-header, #sc-footer):is(#sc-header, #sc-footer) .sc-menu-toggle:checked ~ .sc-nav { display: flex; }
+  :is(#sc-header, #sc-footer):is(#sc-header, #sc-footer) .sc-top { display: flex; padding: 12px 4px; font-size: 1rem; border-bottom: 1px solid var(--sc-line); border-radius: 0; }
+  :is(#sc-header, #sc-footer):is(#sc-header, #sc-footer) .sc-has-drop::after { display: none; }
+  :is(#sc-header, #sc-footer):is(#sc-header, #sc-footer) .sc-drop {
+    position: static; display: flex; min-width: 0; margin: 0; padding: 4px 0 8px 12px;
+    background: none; border: 0; box-shadow: none;
+  }
+  :is(#sc-header, #sc-footer):is(#sc-header, #sc-footer) .sc-drop a { padding: 8px 4px; }
+  :is(#sc-header, #sc-footer):is(#sc-header, #sc-footer) .sc-cta { margin: 16px 0 0; text-align: center; justify-content: center; padding: 14px 18px; }
+}
+
+/* ---------- Pied de page ---------- */
+:is(#sc-header, #sc-footer):is(#sc-header, #sc-footer).sc-footer {
+  position: relative; z-index: 1;
+  margin: 0; padding: 56px 0 28px;
+  background: var(--sc-bg); border-top: 1px solid var(--sc-line);
+  font-size: 0.9rem; line-height: 1.6;
+}
+:is(#sc-header, #sc-footer):is(#sc-header, #sc-footer) .sc-fgrid { display: grid; grid-template-columns: 1.4fr repeat(4, 1fr); gap: 32px; }
+:is(#sc-header, #sc-footer):is(#sc-header, #sc-footer) .sc-fbrand p { margin: 16px 0; color: var(--sc-muted); max-width: 300px; }
+:is(#sc-header, #sc-footer):is(#sc-header, #sc-footer) .sc-fbrand address { font-style: normal; color: var(--sc-muted); }
+:is(#sc-header, #sc-footer):is(#sc-header, #sc-footer) .sc-fbrand address a { color: var(--sc-text); }
+:is(#sc-header, #sc-footer):is(#sc-header, #sc-footer) .sc-fbrand address a:hover { color: var(--sc-accent); }
+:is(#sc-header, #sc-footer):is(#sc-header, #sc-footer) .sc-fcol { display: flex; flex-direction: column; gap: 8px; }
+:is(#sc-header, #sc-footer):is(#sc-header, #sc-footer) .sc-ftitle {
+  margin: 0 0 6px; color: var(--sc-accent);
+  font-size: 0.75rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase;
+}
+:is(#sc-header, #sc-footer):is(#sc-header, #sc-footer) .sc-fcol a { color: var(--sc-muted); transition: color 0.2s; }
+:is(#sc-header, #sc-footer):is(#sc-header, #sc-footer) .sc-fcol a:hover, :is(#sc-header, #sc-footer):is(#sc-header, #sc-footer) .sc-fcol a:focus-visible { color: #fff; }
+:is(#sc-header, #sc-footer):is(#sc-header, #sc-footer) .sc-fbottom {
+  margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--sc-line);
+  display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px;
+  font-size: 0.8rem; color: var(--sc-muted);
+}
+:is(#sc-header, #sc-footer):is(#sc-header, #sc-footer) .sc-fbottom a:hover { color: #fff; }
+
+@media (max-width: 1023px) {
+  :is(#sc-header, #sc-footer):is(#sc-header, #sc-footer) .sc-fgrid { grid-template-columns: repeat(2, 1fr); }
+  :is(#sc-header, #sc-footer):is(#sc-header, #sc-footer) .sc-fbrand { grid-column: 1 / -1; }
+}
+@media (max-width: 479px) {
+  :is(#sc-header, #sc-footer):is(#sc-header, #sc-footer) .sc-fgrid { grid-template-columns: 1fr; gap: 28px; }
+}
+
+/* ---------------------------------------------------------------------------
+   Formulaires de rappel des landing pages statiques (public/site-tracking.js).
+   Hors header/footer : ces classes ne servent que dans public/*.html, où le
+   reset à forte spécificité des pages React ne s'applique pas.
+   --------------------------------------------------------------------------- */
+.lead-form button.btn { font-family: inherit; }
+.lead-form button.btn:disabled { opacity: .7; cursor: progress; transform: none; }
+.lead-hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+/* Carte du formulaire de rappel : surface claire sur la page sombre (29/10/2026).
+   Lisibilité de la saisie et point focal de la page ; contrastes WCAG AA (texte ≥ 4,5:1,
+   contour des champs ≥ 3:1). */
+.contact-card.lead-form { background: #f4f7fb; border: 1px solid #d6e0eb; color: #0c1726;
+  box-shadow: 0 30px 70px -24px rgba(0, 0, 0, .65), 0 0 0 1px rgba(255, 255, 255, .04); }
+.contact-card.lead-form h2 { color: #0c1726; }
+.contact-card.lead-form .field label { color: #334155; font-weight: 500; }
+.contact-card.lead-form .field input, .contact-card.lead-form .field select {
+  background: #fff; border: 1px solid #7c8aa0; color: #0c1726; transition: border-color .15s, box-shadow .15s; }
+.contact-card.lead-form .field input::placeholder { color: #6b7789; opacity: 1; }
+.contact-card.lead-form .field input:focus, .contact-card.lead-form .field select:focus {
+  border-color: #2f7fd0; box-shadow: 0 0 0 3px rgba(77, 159, 232, .25); outline: none; }
+.contact-card.lead-form .contact-foot { color: #5b6779; }
+.contact-card.lead-form .lead-status--ok { background: #e6f6ee; border-color: #9fd9bd; color: #11653d; }
+.contact-card.lead-form .lead-status--err { background: #fdf1e7; border-color: #efb98f; color: #8a3d0a; }
+
+/* Mobile : rien ne doit dépasser de l'écran (page qui « glisse » sur le côté). */
+.two-col > *, .hero-grid > *, .stats > * { min-width: 0; }
+@media (max-width: 560px) {
+  .path-choice .pill { white-space: normal; max-width: 100%; }
+  .stat-card { padding: 18px 12px; }
+  .stat-card .label { hyphens: auto; overflow-wrap: break-word; }
+}
+.lead-status { margin: 14px 0 0; padding: 12px 14px; border-radius: 9px; font-size: .9rem; line-height: 1.5; }
+.lead-status a { color: inherit; text-decoration: underline; }
+.lead-status--ok { background: rgba(0, 255, 163, .1); border: 1px solid rgba(0, 255, 163, .35); color: #b8ffe4; }
+.lead-status--err { background: rgba(237, 125, 49, .12); border: 1px solid rgba(237, 125, 49, .45); color: #ffd2b0; }
+
+/* ---------------------------------------------------------------------------
+   Guide des pages piliers (#pl) — contenu de fond, sommaire, FAQ, ressource.
+   Préfixe #pl#pl : spécificité (2,x,x) qui résiste au reset global de l'app React
+   (:not(#\#):not(#\#)), comme le header/footer. Palette alignée sur les landing
+   pages statiques (variables locales, aucun recours aux styles de la page hôte).
+   --------------------------------------------------------------------------- */
+#pl#pl {
+  --pl-bg: #04060e; --pl-raised: #070e1c; --pl-card: #0a1326;
+  --pl-line: rgba(255,255,255,.09); --pl-line-strong: rgba(128,172,225,.22);
+  --pl-text: #e8f0fb; --pl-muted: #dbe2ea; --pl-muted2: #b4bfcc;
+  --pl-accent: #80ace1; --pl-orange: #80ace1;
+  display: block; background: var(--pl-raised);
+  border-top: 1px solid var(--pl-line); border-bottom: 1px solid var(--pl-line);
+  color: var(--pl-text); font-family: var(--font-brand, 'Space Grotesk'), 'Space Grotesk', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  line-height: 1.65; -webkit-font-smoothing: antialiased; box-sizing: border-box;
+  padding: 72px 0;
+}
+#pl#pl * { box-sizing: border-box; }
+#pl#pl a { color: var(--pl-accent); text-decoration: none; }
+#pl#pl a:hover { text-decoration: underline; }
+#pl#pl .pl-wrap { width: min(1080px, calc(100% - 48px)); margin: 0 auto; }
+
+#pl#pl .pl-kicker { margin: 0 0 10px; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: .76rem; letter-spacing: .08em; text-transform: uppercase; color: var(--pl-accent); }
+#pl#pl .pl-head { max-width: 760px; margin-bottom: 44px; }
+#pl#pl .pl-title { margin: 0; font-family: 'Space Grotesk', system-ui, sans-serif; font-weight: 600; letter-spacing: -.02em; font-size: clamp(1.6rem, 3vw, 2.3rem); color: #fff; line-height: 1.18; }
+#pl#pl .pl-meta { margin: 14px 0 0; font-size: .85rem; color: var(--pl-muted2); }
+#pl#pl .pl-intro { margin: 18px 0 0; font-size: 1.08rem; color: var(--pl-muted); }
+
+#pl#pl .pl-grid { display: grid; grid-template-columns: 240px 1fr; gap: 48px; align-items: start; }
+#pl#pl .pl-toc { position: sticky; top: 96px; padding: 20px 22px; background: var(--pl-card); border: 1px solid var(--pl-line); border-radius: 14px; }
+#pl#pl .pl-toc p { margin: 0 0 12px; font-size: .78rem; letter-spacing: .06em; text-transform: uppercase; color: var(--pl-accent); }
+#pl#pl .pl-toc ol { margin: 0; padding: 0 0 0 1.1em; display: grid; gap: 9px; }
+#pl#pl .pl-toc li { font-size: .9rem; color: var(--pl-muted); }
+#pl#pl .pl-toc a { color: var(--pl-muted); }
+#pl#pl .pl-toc a:hover { color: #fff; }
+
+#pl#pl .pl-body { min-width: 0; }
+#pl#pl .pl-sec { padding: 0 0 36px; }
+#pl#pl .pl-sec + .pl-sec { border-top: 1px solid var(--pl-line); padding-top: 36px; }
+#pl#pl .pl-sec h2 { margin: 0 0 16px; font-family: 'Space Grotesk', system-ui, sans-serif; font-weight: 600; letter-spacing: -.02em; font-size: clamp(1.35rem, 2.4vw, 1.75rem); color: #fff; scroll-margin-top: 96px; }
+#pl#pl .pl-sec h3 { margin: 26px 0 10px; font-family: 'Space Grotesk', system-ui, sans-serif; font-weight: 600; font-size: 1.1rem; color: #e7edf6; }
+#pl#pl .pl-sec p { margin: 0 0 14px; color: #c7d0dd; }
+#pl#pl .pl-sec ul, #pl#pl .pl-sec ol { margin: 0 0 16px; padding-left: 1.3em; color: #c7d0dd; }
+#pl#pl .pl-sec li { margin: 0 0 8px; }
+#pl#pl .pl-sec strong { color: #fff; font-weight: 600; }
+#pl#pl .pl-sec table { width: 100%; border-collapse: collapse; margin: 6px 0 20px; font-size: .92rem; }
+#pl#pl .pl-sec th, #pl#pl .pl-sec td { text-align: left; padding: 11px 14px; border: 1px solid var(--pl-line); vertical-align: top; color: #c7d0dd; }
+/* Mobile : un tableau trop large défile dans son cadre au lieu d'élargir la page. */
+@media (max-width: 640px) {
+  #pl#pl .pl-sec table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  #pl#pl .pl-sec th, #pl#pl .pl-sec td { padding: 9px 10px; }
+}
+#pl#pl .pl-sec thead th { background: var(--pl-card); color: #fff; font-weight: 600; }
+
+#pl#pl .pl-faq { border: 1px solid var(--pl-line); border-radius: 12px; background: var(--pl-card); margin-bottom: 12px; overflow: hidden; }
+#pl#pl .pl-faq summary { list-style: none; cursor: pointer; padding: 16px 20px; font-family: 'Space Grotesk', system-ui, sans-serif; font-weight: 600; color: #fff; display: flex; justify-content: space-between; gap: 16px; }
+#pl#pl .pl-faq summary::-webkit-details-marker { display: none; }
+#pl#pl .pl-faq summary::after { content: '+'; color: var(--pl-accent); font-size: 1.3rem; line-height: 1; flex-shrink: 0; }
+#pl#pl .pl-faq[open] summary::after { content: '\2212'; }
+#pl#pl .pl-faq p { margin: 0; padding: 0 20px 18px; color: #c7d0dd; }
+
+#pl#pl .pl-res { margin-top: 20px; display: grid; grid-template-columns: 1fr 360px; gap: 28px; align-items: center; padding: 28px; background: var(--pl-card); border: 1px solid var(--pl-line-strong); border-radius: 16px; scroll-margin-top: 96px; }
+#pl#pl .pl-res h2 { margin: 0 0 8px; font-family: 'Space Grotesk', system-ui, sans-serif; font-weight: 600; font-size: 1.35rem; color: #fff; }
+#pl#pl .pl-res-text p { margin: 0 0 12px; color: var(--pl-muted); }
+#pl#pl .pl-res-text ul { margin: 0; padding-left: 1.2em; color: #c7d0dd; font-size: .92rem; }
+#pl#pl .pl-res-form { display: grid; gap: 8px; padding: 22px; background: var(--pl-raised); border: 1px solid var(--pl-line); border-radius: 12px; }
+#pl#pl .pl-res-form label { font-size: .82rem; color: var(--pl-muted); }
+#pl#pl .pl-res-form input { width: 100%; padding: 11px 13px; background: var(--pl-bg); border: 1px solid var(--pl-line); border-radius: 8px; color: var(--pl-text); font-family: inherit; font-size: .92rem; }
+#pl#pl .pl-res-form input:focus { outline: none; border-color: var(--pl-accent); }
+#pl#pl .pl-btn { margin-top: 6px; padding: 13px 18px; border: none; border-radius: 9px; cursor: pointer; font-family: inherit; font-weight: 600; font-size: .95rem; color: #0b1526; background: linear-gradient(120deg, #a6c5ea, var(--pl-orange)); }
+#pl#pl .pl-btn:hover { filter: brightness(1.05); }
+#pl#pl .pl-btn:disabled { opacity: .7; cursor: progress; }
+#pl#pl .pl-res-foot { margin: 4px 0 0; font-size: .76rem; color: var(--pl-muted2); }
+#pl#pl .pl-res-foot a, #pl#pl .pl-meta a, #pl#pl .pl-sec p a, #pl#pl .pl-sec li a { text-decoration: underline; text-underline-offset: 2px; }
+
+#pl#pl .pl-cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin-top: 4px; }
+#pl#pl .pl-card { display: block; padding: 18px 20px; background: var(--pl-card); border: 1px solid var(--pl-line); border-radius: 12px; transition: border-color .2s; }
+#pl#pl .pl-card:hover { border-color: var(--pl-accent); text-decoration: none; }
+#pl#pl .pl-card strong { display: block; color: #fff; font-family: 'Space Grotesk', system-ui, sans-serif; margin-bottom: 4px; }
+#pl#pl .pl-card span { display: block; font-size: .88rem; color: var(--pl-muted); }
+#pl#pl .pl-subtitle { margin: 26px 0 10px; font-size: .78rem; letter-spacing: .06em; text-transform: uppercase; color: var(--pl-accent); }
+#pl#pl .pl-articles { margin: 0; padding-left: 1.2em; }
+#pl#pl .pl-articles li { margin-bottom: 7px; }
+
+@media (max-width: 860px) {
+  #pl#pl .pl-grid { grid-template-columns: 1fr; gap: 28px; }
+  #pl#pl .pl-toc { position: static; }
+  #pl#pl .pl-res { grid-template-columns: 1fr; }
+  #pl#pl .pl-cards { grid-template-columns: 1fr; }
+}
+
+/* Badge de certification ISO 27001 (pied de page) */
+:is(#sc-header, #sc-footer):is(#sc-header, #sc-footer) .sc-badge { display: inline-flex; align-items: center; gap: 12px; margin-top: 18px; color: var(--sc-muted); font-size: 0.82rem; line-height: 1.4; }
+:is(#sc-header, #sc-footer):is(#sc-header, #sc-footer) .sc-badge img { display: block; width: 58px; height: auto; border-radius: 4px; }
+:is(#sc-header, #sc-footer):is(#sc-header, #sc-footer) .sc-badge:hover span { color: var(--sc-text); }
+
+/* ---------------------------------------------------------------------------
+   Conversion (05/11/2026) : lien secondaire vers Calendly sous les boutons qui
+   mènent au formulaire, bouton fixe « Être rappelé » sur mobile (accueil,
+   ISO 27001), décalé à droite pour laisser la place au badge cookies Axeptio
+   (bas gauche, ~53 px), et ancre du formulaire sous l'en-tête collant.
+   --------------------------------------------------------------------------- */
+.lead-form { scroll-margin-top: 84px; }
+.cta-alt { display: inline-block; margin: 14px 0 0 18px; font-size: .92rem; color: #9fb3c8;
+  text-decoration: underline; text-underline-offset: 3px; }
+.cta-alt:hover { color: #fff; }
+.cta .cta-alt { display: block; margin: 14px auto 0; }
+.cta-foot a { color: inherit; text-decoration: none; }
+.st-sticky-cta { display: none; }
+@media (max-width: 560px) {
+  .cta-alt { display: block; margin: 12px 0 0; }
+}
+@media (max-width: 920px) {
+  .st-sticky-cta { display: block; position: fixed; left: 0; right: 0; bottom: 0; z-index: 50;
+    padding: 12px 16px calc(12px + env(safe-area-inset-bottom)) 84px;
+    background: rgba(2, 8, 23, .96); border-top: 1px solid rgba(255, 255, 255, .08);
+    -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
+  .st-sticky-cta .btn { display: flex; justify-content: center; width: 100%; padding: 14px; box-sizing: border-box; }
+  body:has(.st-sticky-cta) { padding-bottom: 76px; }
+}
+
+/* Sélecteur de langue FR / EN (visible sur toutes les tailles d'écran). */
+:is(#sc-header, #sc-footer):is(#sc-header, #sc-footer) .sc-lang {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-width: 44px; height: 44px; padding: 0 10px; margin-left: 8px;
+  border: 1px solid var(--sc-line); border-radius: 10px;
+  color: var(--sc-text); font-size: 0.82rem; font-weight: 700; letter-spacing: 0.08em; text-decoration: none;
+}
+:is(#sc-header, #sc-footer):is(#sc-header, #sc-footer) .sc-lang:hover { border-color: var(--sc-accent); color: #fff; }
+@media (min-width: 1200px) { :is(#sc-header, #sc-footer):is(#sc-header, #sc-footer) .sc-lang { order: 10; height: 40px; } }
+</style>
+<script>window.dataLayer=window.dataLayer||[];window.gtag=window.gtag||function(){window.dataLayer.push(arguments)};gtag("consent","default",{ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied",analytics_storage:"denied",wait_for_update:500});window.dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});window.axeptioSettings={clientId:"6a4cbef4ca068258325d3336",cookiesVersion:"8673893a-20ef-4cee-bf5f-cf7b8975182c",googleConsentMode:{default:{ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied",analytics_storage:"denied",wait_for_update:500}}};(function(w,d){var done=0,ev=["pointerdown","keydown","touchstart","scroll","mousemove"];function add(src){var s=d.createElement("script");s.async=true;s.src=src;d.head.appendChild(s)}function load(){if(done)return;done=1;ev.forEach(function(e){w.removeEventListener(e,load,{passive:true})});add("https://static.axept.io/sdk.js");add("https://www.googletagmanager.com/gtm.js?id=GTM-NB64TX95")}ev.forEach(function(e){w.addEventListener(e,load,{passive:true})});if(d.readyState==="complete")setTimeout(load,5000);else w.addEventListener("load",function(){setTimeout(load,5000)})})(window,document);</script>
+<script defer src="/site-tracking.js"></script>
+<!-- /site-chrome:head -->
+</head>
+
+<body>
+<!-- site-chrome:gtm-noscript -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NB64TX95" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- /site-chrome:gtm-noscript -->
+
+<!-- site-chrome:header -->
+<header id="sc-header" class="sc-header sc-header--sticky"><div class="sc-wrap sc-bar"><a class="sc-brand" href="/"><img src="/assets/logo-securitrust.png" alt="SecuriTrust – Accueil" width="160" height="33" /></a><a class="sc-tel" href="tel:+33186044431" aria-label="Appeler SecuriTrust au 01 86 04 44 31"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span>01 86 04 44 31</span></a><a class="sc-lang" href="/lang/en" hreflang="en" lang="en" aria-label="English version">EN</a><input type="checkbox" id="sc-menu" class="sc-menu-toggle" aria-label="Ouvrir le menu" /><label for="sc-menu" class="sc-burger" aria-hidden="true"><span></span></label><nav class="sc-nav" aria-label="Navigation principale"><div class="sc-item"><a class="sc-top sc-has-drop" href="/pentest">Pentest</a><div class="sc-drop"><a href="/pentest-web">Pentest web</a><a href="/pentest-externe">Pentest externe</a><a href="/pentest-interne">Pentest interne</a><a href="/pentest-mobile">Pentest mobile</a><a href="/pentest-ad">Pentest Active Directory</a><a href="/audit-o365">Audit Microsoft 365</a><a href="/audit-flash">Diagnostic flash</a></div></div><div class="sc-item"><a class="sc-top sc-has-drop" href="/gouvernance-conformite">Gouvernance</a><div class="sc-drop"><a href="/nis2">NIS2</a><a href="/iso27001">ISO 27001</a><a href="/hds">HDS</a><a href="/tisax">TISAX</a><a href="/rgpd">RGPD</a><a href="/dora">DORA</a><a href="/part-is">Part-IS (aviation)</a></div></div><div class="sc-item"><a class="sc-top sc-has-drop" href="/formations">Formations</a><div class="sc-drop"><a href="/formations/construire-smsi-iso-27001">Construire un SMSI ISO 27001</a></div></div><a class="sc-top" href="/rssi-externalise">RSSI externalisé</a><a class="sc-top" href="/articles">Articles</a><a class="sc-top" href="/nous-rejoindre">Nous rejoindre</a><a class="sc-top" href="/contact">Contact</a><a class="sc-cta" href="https://calendly.com/expert-securitrust" target="_blank" rel="noopener noreferrer">Parler à un expert</a></nav></div></header>
+<!-- /site-chrome:header -->
+
+<main>
+
+  <section class="hero">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Fil d'ariane">
+        <a href="/">Accueil</a>
+        <span class="sep">&rsaquo;</span>
+        <a href="/gouvernance-conformite">Conformité</a>
+        <span class="sep">&rsaquo;</span>
+        <span class="current" aria-current="page">Part-IS</span>
+      </nav>
+
+      <div class="path-choice">
+        <a href="https://calendly.com/expert-securitrust" target="_blank" rel="noopener noreferrer" class="pill pill-filled">Je connais Part-IS, je veux un RDV avec un expert</a>
+        <a href="#part-is-explication" class="pill pill-outline">Je ne sais pas ce qu&rsquo;est Part-IS</a>
+      </div>
+    </div>
+
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow"><span class="dot"></span>Cybersécurité &amp; conformité aéronautique</span>
+        <h1>Part-IS : maîtrisez les risques cyber qui pèsent sur la sécurité aérienne.</h1>
+        <p class="hero-define">
+          Part-IS désigne les exigences européennes de sécurité de l&rsquo;information de l&rsquo;aviation
+          civile, fixées par le règlement délégué (UE) 2022/1645 et le règlement d&rsquo;exécution (UE) 2023/203.
+          Elles s&rsquo;appliquent depuis le 16 octobre 2025 ou le 22 février 2026 selon l&rsquo;organisme ;
+          ce n&rsquo;est pas une certification, mais une exigence réglementaire contrôlée par votre autorité,
+          en France la DSAC.
+        </p>
+        <p class="hero-lede">
+          SecuriTrust vous accompagne dans votre conformité Part-IS, de l&rsquo;analyse des risques à la
+          rédaction du manuel ISMM, pour protéger vos opérations et répondre aux attentes de votre autorité.
+        </p>
+
+        <div class="hero-dirigeants">
+          <p class="hero-dirigeants-label mono">Ce que Part-IS change pour les dirigeants</p>
+          <div class="hero-dirigeants-item">
+            <strong>Sécurité des vols protégée</strong>
+            <span>Identifiez les risques numériques qui peuvent affecter vos activités agréées et traitez-les.</span>
+          </div>
+          <div class="hero-dirigeants-item">
+            <strong>Autorité rassurée</strong>
+            <span>Présentez un système de management proportionné, documenté et réellement appliqué.</span>
+          </div>
+          <div class="hero-dirigeants-item">
+            <strong>Incidents maîtrisés</strong>
+            <span>Détectez, traitez et signalez sous 72 heures les incidents qui touchent la sécurité aérienne.</span>
+          </div>
+        </div>
+
+        <a href="https://calendly.com/expert-securitrust" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Évaluer ma situation →</a>
+
+        <div class="hero-meta">
+          <span>🛡️ Certifié <strong>ISO 27001</strong></span>
+          <span>✅ Qualifié <strong>PASSI</strong> par l&rsquo;ANSSI</span>
+          <span>👥 <strong>+100</strong> clients accompagnés</span>
+        </div>
+      </div>
+
+      <form class="contact-card lead-form" id="contact" data-lead-form="lp_rappel" data-lead-static data-service="Part-IS" data-subject="Demande de rappel sous 2h — Part-IS" data-source="Part-IS — formulaire Être rappelé sous 2h">
+        <h2>Parlez à un expert Part-IS</h2>
+        <div class="field">
+          <label for="name">Nom</label>
+          <input id="name" name="name" autocomplete="name" required type="text" placeholder="Votre nom et prénom" />
+        </div>
+        <div class="field">
+          <label for="email">Email professionnel</label>
+          <input id="email" name="email" autocomplete="email" required type="email" placeholder="prenom@entreprise.fr" />
+        </div>
+        <div class="field">
+          <label for="phone">Téléphone (facultatif, sinon réponse par email)</label>
+          <input id="phone" name="phone" autocomplete="tel" type="tel" placeholder="06 12 34 56 78" />
+        </div>
+        <div class="lead-hp" aria-hidden="true"><label>Site web <input name="website" tabindex="-1" autocomplete="off" /></label></div>
+        <button type="submit" class="btn btn-primary">Être rappelé sous 2h →</button>
+        <p class="lead-status" role="status" aria-live="polite" hidden></p>
+        <p class="contact-foot">Réponse sous 2h · 100% confidentiel</p>
+      </form>
+    </div>
+  </section>
+
+  <section id="part-is-explication">
+    <div class="container">
+      <div class="section-intro">
+        <h2>Part-IS, en quelques mots</h2>
+        <p>
+          Part-IS demande aux organismes de l&rsquo;aviation d&rsquo;identifier les risques liés à la sécurité
+          de l&rsquo;information qui peuvent avoir un impact sur la sécurité aérienne, de les traiter, et de
+          détecter et signaler les incidents à leur autorité.
+        </p>
+      </div>
+
+      <div class="cards">
+        <article class="card">
+          <div class="num mono">01</div>
+          <h3>Un système de management</h3>
+          <p>Un SGSI proportionné à vos activités, intégrable à votre système de gestion de la sécurité existant.</p>
+        </article>
+        <article class="card">
+          <div class="num mono">02</div>
+          <h3>Des risques maîtrisés</h3>
+          <p>Analyse des éléments exposés et des interfaces avec les autres organismes, puis traitement des risques.</p>
+        </article>
+        <article class="card">
+          <div class="num mono">03</div>
+          <h3>Des incidents signalés</h3>
+          <p>Détection, réponse, rétablissement, et notification à l&rsquo;autorité dans les 72 heures.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="highlight">
+    <div class="container">
+      <div class="section-intro">
+        <h2>Qui est concerné ?</h2>
+        <p>
+          Part-IS s&rsquo;applique à la quasi-totalité des organismes agréés de l&rsquo;aviation civile européenne,
+          ainsi qu&rsquo;aux autorités elles-mêmes.
+        </p>
+      </div>
+
+      <div class="cards">
+        <article class="card">
+          <h3>Conception et production</h3>
+          <p>Organismes agréés Part 21 (DOA, POA), concernés depuis le 16 octobre 2025.</p>
+        </article>
+        <article class="card">
+          <h3>Aérodromes</h3>
+          <p>Exploitants d&rsquo;aérodrome et prestataires de gestion d&rsquo;aire de trafic, depuis le 16 octobre 2025.</p>
+        </article>
+        <article class="card">
+          <h3>Exploitants aériens</h3>
+          <p>Compagnies et exploitants titulaires d&rsquo;un certificat de transporteur aérien, depuis le 22 février 2026.</p>
+        </article>
+        <article class="card">
+          <h3>Maintenance et navigabilité</h3>
+          <p>Organismes Part-145 et CAMO, depuis le 22 février 2026.</p>
+        </article>
+        <article class="card">
+          <h3>Formation et navigation aérienne</h3>
+          <p>Organismes de formation, centres aéromédicaux, simulateurs, services de navigation aérienne et U-space.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-intro">
+        <h2>Comment SecuriTrust intervient</h2>
+        <p>
+          SecuriTrust transforme les exigences Part-IS en une feuille de route opérationnelle,
+          adaptée à vos agréments, à vos risques et à votre organisation.
+        </p>
+      </div>
+
+      <div class="cards">
+        <article class="card">
+          <div class="num mono">01</div>
+          <h3>Cadrage Part-IS</h3>
+          <p>Agréments concernés, texte applicable, autorité compétente et opportunité d&rsquo;une dérogation.</p>
+        </article>
+        <article class="card">
+          <div class="num mono">02</div>
+          <h3>Analyse des risques</h3>
+          <p>Éléments exposés, interfaces avec les autres organismes et impact sur la sécurité aérienne.</p>
+        </article>
+        <article class="card">
+          <div class="num mono">03</div>
+          <h3>SGSI et manuel ISMM</h3>
+          <p>Politique, rôles, procédures et manuel prêt à être soumis à votre autorité.</p>
+        </article>
+        <article class="card">
+          <div class="num mono">04</div>
+          <h3>Gestion des incidents</h3>
+          <p>Signalement interne, critères de notification et exercice du circuit des 72 heures.</p>
+        </article>
+        <article class="card">
+          <div class="num mono">05</div>
+          <h3>Contrôle et amélioration</h3>
+          <p>Audit interne, tests d&rsquo;intrusion par un prestataire qualifié PASSI et amélioration continue.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="highlight">
+    <div class="container">
+      <div class="section-intro">
+        <h2>Les exigences clés de Part-IS</h2>
+        <p>
+          Les règlements Part-IS structurent vos obligations autour d&rsquo;un système de management
+          de la sécurité de l&rsquo;information tourné vers la sécurité aérienne.
+        </p>
+      </div>
+
+      <div class="two-col">
+        <div class="panel ok">
+          <h3>Les exigences</h3>
+          <ul>
+            <li><span class="ico">✓</span>Système de management de la sécurité de l&rsquo;information (SGSI)</li>
+            <li><span class="ico">✓</span>Analyse et traitement des risques, interfaces comprises</li>
+            <li><span class="ico">✓</span>Signalement interne et notification à l&rsquo;autorité sous 72 heures</li>
+            <li><span class="ico">✓</span>Détection, réponse et rétablissement</li>
+            <li><span class="ico">✓</span>Maîtrise des activités sous-traitées</li>
+            <li><span class="ico">✓</span>Manuel ISMM approuvé et amélioration continue</li>
+          </ul>
+        </div>
+
+        <div class="panel warn">
+          <h3>À retenir</h3>
+          <ul>
+            <li><span class="ico">!</span>Part-IS s&rsquo;applique depuis le 16 octobre 2025 ou le 22 février 2026 selon l&rsquo;organisme</li>
+            <li><span class="ico">!</span>Ce n&rsquo;est pas une certification, mais une exigence contrôlée par votre autorité</li>
+            <li><span class="ico">!</span>Le critère central est l&rsquo;impact sur la sécurité aérienne</li>
+            <li><span class="ico">!</span>Une dérogation n&rsquo;est possible qu&rsquo;avec une analyse de risques documentée</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  
+</section><!-- site-chrome:pillar -->
+<section id="pl" class="pl" aria-labelledby="pl-title"><div class="pl-wrap"><div class="pl-head"><p class="pl-kicker">Guide complet</p><p class="pl-title" id="pl-title">Conformité Part-IS : le guide complet de la sécurité de l’information dans l’aviation</p><p class="pl-meta">Équipe SecuriTrust · Mis à jour le <time datetime="2026-12-08">8 décembre 2026</time> · 8 min de lecture</p><p class="pl-intro">Depuis le 16 octobre 2025 pour les uns et le 22 février 2026 pour les autres, les organismes de l’aviation civile européenne doivent gérer les risques liés à la sécurité de l’information qui peuvent avoir un impact sur la sécurité aérienne. Ce guide détaille ce que les règlements Part-IS exigent concrètement : système de management de la sécurité de l’information, analyse des risques et des interfaces, notification des incidents sous 72 heures, manuel ISMM. Il propose aussi une démarche de mise en conformité proportionnée.</p></div><div class="pl-grid"><nav class="pl-toc" aria-label="Sommaire du guide"><p>Sommaire</p><ol><li><a href="#part-is-definition">Qu’est-ce que Part-IS ?</a></li><li><a href="#part-is-concerne">Qui est concerné, et depuis quand ?</a></li><li><a href="#part-is-exigences">Les exigences de Part-IS, point par point</a></li><li><a href="#part-is-incidents">Notification des incidents : la règle des 72 heures</a></li><li><a href="#part-is-iso27001-nis2">Part-IS, ISO 27001 et NIS2</a></li><li><a href="#part-is-vigilance">Les points de vigilance</a></li><li><a href="#part-is-demarche">Une démarche de mise en conformité en 6 étapes</a></li><li><a href="#faq">Questions fréquentes</a></li><li><a href="#aller-plus-loin">Pour aller plus loin</a></li></ol></nav><div class="pl-body"><section class="pl-sec" id="part-is-definition"><h2>Qu’est-ce que Part-IS ?</h2><p><strong>Part-IS</strong> (pour <em>Information Security</em>) désigne les exigences européennes de sécurité de l’information de l’aviation civile. Elles sont fixées par deux textes de la Commission, préparés par l’Agence de l’Union européenne pour la sécurité aérienne (EASA) :</p>
+<ul>
+<li>le <strong>règlement délégué (UE) 2022/1645</strong>, dont l’annexe <strong>Part-IS.D.OR</strong> vise les organismes de conception et de production et les exploitants d’aérodrome ;</li>
+<li>le <strong>règlement d’exécution (UE) 2023/203</strong>, dont l’annexe <strong>Part-IS.I.OR</strong> vise la plupart des autres organismes (exploitants aériens, maintenance, formation, navigation aérienne…) et l’annexe <strong>Part-IS.AR</strong> les autorités compétentes elles-mêmes.</li>
+</ul>
+<p>Les exigences applicables aux organismes sont presque identiques dans les deux textes. Leur objectif n’est pas la cybersécurité en général, mais la <strong>sécurité aérienne</strong> : identifier les risques liés à la sécurité de l’information qui peuvent l’affecter, les traiter, détecter les incidents, y répondre et les signaler.</p>
+<p>Part-IS n’est pas une certification : c’est une exigence réglementaire, contrôlée par l’autorité qui surveille déjà l’organisme. Le système de management de la sécurité de l’information (SGSI, ou ISMS en anglais) peut s’intégrer aux systèmes de management existants, comme le système de gestion de la sécurité (SGS), et peut s’inspirer de la norme <a href="/iso27001">ISO/IEC 27001</a>.</p></section><section class="pl-sec" id="part-is-concerne"><h2>Qui est concerné, et depuis quand ?</h2><table>
+<thead><tr><th>Texte</th><th>Organismes concernés</th><th>Applicable depuis</th></tr></thead>
+<tbody>
+<tr><td>Règlement délégué (UE) 2022/1645 (Part-IS.D.OR)</td><td>Organismes de conception et de production (Part 21, sous-parties J et G), exploitants d’aérodrome et prestataires de services de gestion d’aire de trafic</td><td>16 octobre 2025</td></tr>
+<tr><td>Règlement d’exécution (UE) 2023/203 (Part-IS.I.OR)</td><td>Exploitants aériens, organismes de maintenance Part-145, organismes de gestion du maintien de la navigabilité (CAMO), organismes de formation (ATO), centres aéromédicaux, exploitants de simulateurs (FSTD), prestataires de services de navigation aérienne et de services U-space, entre autres</td><td>22 février 2026</td></tr>
+<tr><td>Règlement d’exécution (UE) 2023/203 (Part-IS.AR)</td><td>Autorités compétentes, y compris l’EASA</td><td>22 février 2026</td></tr>
+</tbody>
+</table>
+<p>Certains organismes sont exclus, par exemple ceux qui conçoivent ou produisent uniquement des aéronefs de la catégorie ELA2. Le périmètre exact dépend de vos agréments : il se vérifie agrément par agrément.</p>
+<p>En France, l’<strong>autorité compétente</strong> est la Direction de la sécurité de l’aviation civile (<strong>DSAC</strong>), sauf pour les organismes agréés directement par l’EASA. C’est elle qui approuve le manuel ISMM et contrôle la mise en œuvre lors de la surveillance habituelle.</p>
+<h3>La dérogation pour les organismes sans risque</h3>
+<p>Un organisme peut demander à son autorité une <strong>dérogation</strong> (point IS.I.OR.200(e)) s’il démontre, par une analyse de risques documentée, que ses activités et services ne présentent aucun risque lié à la sécurité de l’information ayant un impact potentiel sur la sécurité aérienne. Cette dérogation est réexaminée lors de la surveillance et à chaque changement de périmètre. Même dérogé, l’organisme reste tenu de protéger les informations reçues d’autres organismes et de respecter les obligations de compte rendu d’événements.</p></section><section class="pl-sec" id="part-is-exigences"><h2>Les exigences de Part-IS, point par point</h2><p>Les exigences applicables aux organismes sont numérotées de IS.I.OR.200 à IS.I.OR.260 (IS.D.OR pour le règlement délégué) :</p>
+<table>
+<thead><tr><th>Point</th><th>Exigence</th><th>Ce que cela demande</th></tr></thead>
+<tbody>
+<tr><td>200</td><td>Système de management (SGSI)</td><td>Un SGSI proportionné à la nature et à la complexité des activités, avec une politique de sécurité de l’information</td></tr>
+<tr><td>205</td><td>Analyse des risques</td><td>Identifier les éléments exposés (activités, installations, systèmes, données) et les interfaces avec d’autres organismes</td></tr>
+<tr><td>210</td><td>Traitement des risques</td><td>Définir et mettre en œuvre les mesures de traitement</td></tr>
+<tr><td>215</td><td>Signalement interne</td><td>Un circuit pour remonter les événements de sécurité de l’information</td></tr>
+<tr><td>220</td><td>Détection, réponse et rétablissement</td><td>Détecter les incidents, y répondre et rétablir les activités</td></tr>
+<tr><td>225</td><td>Réponse aux constats de l’autorité</td><td>Traiter les vulnérabilités et constats notifiés par l’autorité compétente</td></tr>
+<tr><td>230</td><td>Signalement externe</td><td>Notifier à l’autorité les incidents et vulnérabilités significatifs, dans les 72 heures</td></tr>
+<tr><td>235</td><td>Sous-traitance</td><td>Encadrer les activités de management de la sécurité de l’information confiées à des tiers</td></tr>
+<tr><td>240</td><td>Personnel</td><td>Un dirigeant responsable, des responsables désignés, un personnel compétent et formé</td></tr>
+<tr><td>245</td><td>Conservation des enregistrements</td><td>Conserver les enregistrements du SGSI, en règle générale au moins 5 ans</td></tr>
+<tr><td>250</td><td>Manuel ISMM</td><td>Le manuel du SGSI, approuvé par l’autorité, avec l’engagement signé du dirigeant responsable</td></tr>
+<tr><td>255</td><td>Changements</td><td>Gérer les modifications du SGSI selon une procédure approuvée</td></tr>
+<tr><td>260</td><td>Amélioration continue</td><td>Évaluer l’efficacité du SGSI et l’améliorer</td></tr>
+</tbody>
+</table>
+<p>Ces points sont complétés par des moyens acceptables de conformité et des éléments d’orientation (AMC et GM) publiés par l’EASA, qui servent de référence lors des contrôles.</p></section><section class="pl-sec" id="part-is-incidents"><h2>Notification des incidents : la règle des 72 heures</h2><p>Part-IS distingue deux circuits :</p>
+<ul>
+<li>le <strong>signalement interne</strong> (IS.I.OR.215), qui permet à chacun dans l’organisme de remonter un événement de sécurité de l’information ;</li>
+<li>le <strong>signalement externe</strong> (IS.I.OR.230) : les incidents et vulnérabilités qui peuvent représenter un risque significatif pour la sécurité aérienne sont notifiés à l’autorité compétente <strong>dès que possible, et au plus tard 72 heures</strong> après que l’organisme en a eu connaissance, sauf circonstances exceptionnelles.</li>
+</ul>
+<p>Dans cette limite de 72 heures, l’urgence de la notification dépend de la gravité de l’impact sur la sécurité. Ce circuit s’articule avec le compte rendu d’événements de sécurité prévu par le règlement (UE) n° 376/2014, auquel la plupart des organismes sont déjà soumis.</p>
+<p>Le délai ne se tient qu’avec des critères de qualification clairs, un circuit de décision connu et des modèles de notification prêts, testés lors d’un exercice.</p></section><section class="pl-sec" id="part-is-iso27001-nis2"><h2>Part-IS, ISO 27001 et NIS2</h2><p><strong>ISO 27001</strong> est un bon point de départ : la structure d’un SGSI certifié (politique, analyse de risques, mesures, audit interne, revue de direction) se retrouve dans Part-IS. Mais un SGSI ISO 27001 existant ne suffit pas tel quel :</p>
+<ul>
+<li>le <strong>critère de risque</strong> de Part-IS est l’impact sur la sécurité aérienne, pas seulement la confidentialité, l’intégrité et la disponibilité de l’information ;</li>
+<li>le <strong>périmètre</strong> doit couvrir les activités agréées et les interfaces avec les autres organismes de l’aviation ;</li>
+<li>Part-IS ajoute des exigences propres : manuel ISMM approuvé par l’autorité, notification sous 72 heures, rôles réglementaires (dirigeant responsable, responsables désignés).</li>
+</ul>
+<p>Certains organismes de l’aviation peuvent aussi relever de la directive <a href="/nis2">NIS2</a>. Le règlement prévoit que le respect d’exigences équivalentes issues de la législation européenne sur la sécurité des réseaux et des systèmes d’information puisse valoir conformité à certaines exigences de Part-IS, dans les conditions qu’il fixe. L’articulation entre les deux régimes est à valider avec votre autorité compétente.</p></section><section class="pl-sec" id="part-is-vigilance"><h2>Les points de vigilance</h2><ul>
+<li><strong>Un périmètre limité à l’informatique de gestion</strong>, sans lien avec les activités agréées ni avec la sécurité des vols.</li>
+<li><strong>Des interfaces oubliées</strong> : prestataires, sous-traitants et autres organismes de l’aviation avec lesquels l’organisme échange des données ou des systèmes.</li>
+<li><strong>Un manuel ISMM générique</strong>, recopié d’un SGSI ISO 27001, qui ne décrit ni les rôles réglementaires ni les procédures réellement appliquées.</li>
+<li><strong>Un dirigeant responsable peu impliqué</strong>, alors que Part-IS lui attribue la responsabilité du SGSI et l’engagement du manuel.</li>
+<li><strong>Une notification sous 72 heures jamais exercée</strong> : critères flous, circuit de décision inconnu, contact de l’autorité non identifié.</li>
+<li><strong>Des sous-traitants non encadrés</strong> : exigences de sécurité absentes des contrats, aucune remontée d’incident prévue.</li>
+</ul></section><section class="pl-sec" id="part-is-demarche"><h2>Une démarche de mise en conformité en 6 étapes</h2><ol>
+<li><strong>Cadrer</strong> : agréments concernés, texte applicable, autorité compétente, éventuelle demande de dérogation.</li>
+<li><strong>Analyser les risques</strong> qui peuvent affecter la sécurité aérienne, en recensant les éléments exposés et les interfaces avec les autres organismes. Une méthode comme <a href="/ebios-rm">EBIOS Risk Manager</a> s’y prête bien.</li>
+<li><strong>Mesurer les écarts</strong> avec chacun des points IS.I.OR.200 à 260 (ou IS.D.OR).</li>
+<li><strong>Construire le SGSI et le manuel ISMM</strong> : politique, rôles, procédures, intégration au système de gestion de la sécurité existant, puis soumission du manuel à l’autorité.</li>
+<li><strong>Outiller la gestion des incidents</strong> : signalement interne, critères de notification, modèles, exercice du circuit des 72 heures.</li>
+<li><strong>Contrôler et améliorer</strong> : audit interne, <a href="/pentest">tests d’intrusion</a> sur les systèmes qui soutiennent les activités agréées, revue de direction, amélioration continue.</li>
+</ol>
+<p>Selon les orientations publiées par l’EASA, les autorités évaluent la maturité du SGSI de façon progressive : un système d’abord présent et adapté, puis opérationnel et efficace. Mieux vaut donc démontrer rapidement un socle documenté et appliqué, puis le faire mûrir.</p></section><section class="pl-sec" id="faq"><h2>Questions fréquentes</h2><details class="pl-faq"><summary>Qu’est-ce que Part-IS ?</summary><p>Part-IS désigne les exigences européennes de sécurité de l’information de l’aviation civile, fixées par le règlement délégué (UE) 2022/1645 et le règlement d’exécution (UE) 2023/203. Elles imposent aux organismes de gérer les risques liés à la sécurité de l’information qui peuvent avoir un impact sur la sécurité aérienne.</p></details><details class="pl-faq"><summary>Depuis quand Part-IS s’applique-t-il ?</summary><p>Depuis le 16 octobre 2025 pour les organismes de conception et de production et les exploitants d’aérodrome (règlement 2022/1645), et depuis le 22 février 2026 pour les exploitants aériens, la maintenance, la formation, la navigation aérienne et les autorités (règlement 2023/203).</p></details><details class="pl-faq"><summary>Qui contrôle Part-IS en France ?</summary><p>L’autorité compétente qui surveille déjà l’organisme : en France, la Direction de la sécurité de l’aviation civile (DSAC), ou l’EASA pour les organismes qu’elle agrée directement. Elle approuve le manuel ISMM et vérifie la mise en œuvre du système de management.</p></details><details class="pl-faq"><summary>Faut-il être certifié ISO 27001 pour être conforme à Part-IS ?</summary><p>Non. Part-IS n’exige pas de certification. Un système de management ISO 27001 est un bon point de départ, mais il doit être adapté : critère d’impact sur la sécurité aérienne, interfaces avec les autres organismes, manuel ISMM, rôles réglementaires et notification des incidents sous 72 heures.</p></details><details class="pl-faq"><summary>Quel est le délai de notification d’un incident Part-IS ?</summary><p>Les incidents et vulnérabilités qui peuvent représenter un risque significatif pour la sécurité aérienne doivent être notifiés à l’autorité compétente dès que possible, et au plus tard 72 heures après que l’organisme en a eu connaissance, sauf circonstances exceptionnelles.</p></details><details class="pl-faq"><summary>Peut-on être exempté de Part-IS ?</summary><p>Un organisme peut demander une dérogation à son autorité s’il démontre, par une analyse de risques documentée, que ses activités ne présentent aucun risque lié à la sécurité de l’information ayant un impact potentiel sur la sécurité aérienne. La dérogation est réexaminée lors de la surveillance et à chaque changement de périmètre.</p></details><details class="pl-faq"><summary>Qu’est-ce que le manuel ISMM ?</summary><p>L’ISMM (Information Security Management Manual) est le manuel qui décrit le système de management de la sécurité de l’information de l’organisme : engagement signé du dirigeant responsable, politique, rôles, procédures. Il est approuvé par l’autorité compétente et peut être combiné avec d’autres manuels de l’organisme.</p></details></section><section class="pl-sec" id="aller-plus-loin"><h2>Pour aller plus loin</h2><div class="pl-cards"><a class="pl-card" href="/gouvernance-conformite"><strong>Gouvernance &amp; conformité</strong><span>Nos accompagnements réglementaires, de l’audit d’écart au pilotage.</span></a><a class="pl-card" href="/iso27001"><strong>ISO 27001</strong><span>Le système de management de la sécurité de l’information qui sert de socle à Part-IS.</span></a><a class="pl-card" href="/ebios-rm"><strong>Analyse de risques EBIOS RM</strong><span>La méthode de l’ANSSI pour analyser les risques et les interfaces.</span></a><a class="pl-card" href="/pentest"><strong>Pentest</strong><span>Des tests d’intrusion par un prestataire qualifié PASSI sur vos systèmes critiques.</span></a><a class="pl-card" href="/rssi-externalise"><strong>RSSI externalisé</strong><span>Un responsable expérimenté pour piloter votre SGSI dans la durée.</span></a><a class="pl-card" href="/nis2"><strong>Directive NIS2</strong><span>Le cadre transversal de cybersécurité, qui peut aussi concerner l’aviation.</span></a></div></section></div></div></div></section>
+<!-- /site-chrome:pillar -->
+
+
+  <section class="cta-outer">
+    <div class="cta">
+      <h2>Sécurisez vos opérations aériennes</h2>
+      <p>
+        SecuriTrust vous accompagne dans votre conformité Part-IS, de l&rsquo;analyse des risques
+        au manuel ISMM, pour protéger la sécurité de vos activités et répondre à votre autorité.
+      </p>
+      <a href="https://calendly.com/expert-securitrust" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+        Demander un échange →
+      </a>
+      <p class="cta-foot">Réponse sous 2h · 100% confidentiel</p>
+    </div>
+  </section>
+
+</main>
+
+<!-- site-chrome:footer -->
+<footer id="sc-footer" class="sc-footer"><div class="sc-wrap"><div class="sc-fgrid"><div class="sc-fbrand"><a class="sc-brand" href="/"><img src="/assets/logo-securitrust.png" alt="SecuriTrust – Accueil" width="160" height="33" /></a><p>Cabinet de conseil en cybersécurité à Paris depuis 2016 : pentest, audit, conformité et RSSI externalisé.</p><address>11 rue Saint-Didier<br />75116 Paris<br /><a href="tel:+33186044431">01 86 04 44 31</a><br /><a href="mailto:expertise@securitrust.fr">expertise@securitrust.fr</a><br />Lun–Ven · 09:00–18:30</address><a class="sc-badge" href="/certifications"><img src="/afaq-iso27001-securite-trimmed.png" width="58" height="60" loading="lazy" alt="Certifié ISO/IEC 27001 (sécurité de l’information) par AFAQ, AFNOR Certification" /><span>Cabinet certifié ISO&nbsp;27001<br />AFAQ · AFNOR Certification</span></a></div><div class="sc-fcol"><p class="sc-ftitle">Pentest</p><a href="/pentest">Tous nos pentests</a><a href="/pentest-paris">Pentest à Paris</a><a href="/pentest-web">Pentest web</a><a href="/pentest-externe">Pentest externe</a><a href="/pentest-interne">Pentest interne</a><a href="/pentest-mobile">Pentest mobile</a><a href="/pentest-ad">Pentest Active Directory</a><a href="/audit-o365">Audit Microsoft 365</a><a href="/red-team">Red Team</a><a href="/audit-flash">Diagnostic flash</a></div><div class="sc-fcol"><p class="sc-ftitle">Gouvernance &amp; conformité</p><a href="/nis2">NIS2</a><a href="/iso27001">ISO 27001</a><a href="/hds">HDS</a><a href="/tisax">TISAX</a><a href="/rgpd">RGPD</a><a href="/dora">DORA</a><a href="/part-is">Part-IS (aviation)</a><a href="/rssi-externalise">RSSI externalisé</a></div><div class="sc-fcol"><p class="sc-ftitle">Cabinet</p><a href="/equipe">Équipe</a><a href="/certifications">Certifications</a><a href="/cas-clients">Cas clients</a><a href="/secteurs">Secteurs</a><a href="/articles">Articles</a><a href="/nous-rejoindre">Nous rejoindre</a><a href="/contact">Contact</a></div><div class="sc-fcol"><p class="sc-ftitle">Informations légales</p><a href="/mentions-legales">Mentions légales</a><a href="/politique-de-confidentialite">Politique de confidentialité</a><a href="/politique-de-cookies">Politique de cookies</a><a href="/cgv">CGV</a></div></div><div class="sc-fbottom"><span>© 2016–2026 SecuriTrust. Tous droits réservés.</span><a href="https://www.linkedin.com/company/securitrust" target="_blank" rel="noopener noreferrer">LinkedIn</a></div></div></footer>
+<!-- /site-chrome:footer -->
+
+</body>
+</html>

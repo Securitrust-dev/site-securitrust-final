@@ -10,8 +10,9 @@ import pentestAd from './pentest-ad.mjs';
 import tisax from './tisax.mjs';
 import rssiExternalise from './rssi-externalise.mjs';
 import pentest from './pentest.mjs';
+import partIs from './part-is.mjs';
 
-export const PILLARS = [nis2, dora, iso27001, pentestWeb, auditO365, pentestAd, tisax, rssiExternalise, pentest];
+export const PILLARS = [nis2, dora, iso27001, pentestWeb, auditO365, pentestAd, tisax, rssiExternalise, pentest, partIs];
 
 /** Piliers rendus dans une landing page statique public/*.html (file non nul). */
 export const STATIC_PILLARS = PILLARS.filter((p) => p.file);
