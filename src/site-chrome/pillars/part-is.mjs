@@ -14,7 +14,7 @@ export default {
   updated: '2026-12-08',
   guideTitle: 'Conformité Part-IS : le guide complet de la sécurité de l’information dans l’aviation',
   intro:
-    'Depuis le 16 octobre 2025 pour les uns et le 22 février 2026 pour les autres, les organismes de l’aviation civile européenne doivent gérer les risques liés à la sécurité de l’information qui peuvent avoir un impact sur la sécurité aérienne. Ce guide détaille ce que les règlements Part-IS exigent concrètement : système de management de la sécurité de l’information, analyse des risques et des interfaces, notification des incidents sous 72 heures, manuel ISMM. Il propose aussi une démarche de mise en conformité proportionnée.',
+    'Depuis le 16 octobre 2025 pour les uns et le 22 février 2026 pour les autres, les organismes de l’aviation civile européenne doivent gérer les risques liés à la sécurité de l’information qui peuvent avoir un impact sur la sécurité aérienne. Ce guide détaille ce que les règlements Part-IS exigent concrètement : système de management de la sécurité de l’information, analyse des risques et des interfaces, notification des incidents sous 72 heures, manuel MGSI. Il propose aussi une démarche de mise en conformité proportionnée.',
   sections: [
     {
       id: 'part-is-definition',
@@ -25,7 +25,7 @@ export default {
 <li>le <strong>règlement d’exécution (UE) 2023/203</strong>, dont l’annexe <strong>Part-IS.I.OR</strong> vise la plupart des autres organismes (exploitants aériens, maintenance, formation, navigation aérienne…) et l’annexe <strong>Part-IS.AR</strong> les autorités compétentes elles-mêmes.</li>
 </ul>
 <p>Les exigences applicables aux organismes sont presque identiques dans les deux textes. Leur objectif n’est pas la cybersécurité en général, mais la <strong>sécurité aérienne</strong> : identifier les risques liés à la sécurité de l’information qui peuvent l’affecter, les traiter, détecter les incidents, y répondre et les signaler.</p>
-<p>Part-IS n’est pas une certification : c’est une exigence réglementaire, contrôlée par l’autorité qui surveille déjà l’organisme. Le système de management de la sécurité de l’information (SGSI, ou ISMS en anglais) peut s’intégrer aux systèmes de management existants, comme le système de gestion de la sécurité (SGS), et peut s’inspirer de la norme <a href="/iso27001">ISO/IEC 27001</a>.</p>`,
+<p>Part-IS s’applique en complément des autres réglementations Part sectorielles existantes, qui régissent déjà la qualité de service et la gestion de la sécurité des différents acteurs de l’aviation civile. Comme pour ces autres réglementations, son respect est contrôlé annuellement par un organisme agréé par l’autorité compétente (en France, la DSAC). Le système de management de la sécurité de l’information (SGSI, ou ISMS en anglais) peut s’intégrer aux systèmes de management existants, comme le système de gestion de la sécurité (SGS), et peut s’inspirer de la norme <a href="/iso27001">ISO/IEC 27001</a>.</p>`,
     },
     {
       id: 'part-is-concerne',
@@ -39,7 +39,7 @@ export default {
 </tbody>
 </table>
 <p>Certains organismes sont exclus, par exemple ceux qui conçoivent ou produisent uniquement des aéronefs de la catégorie ELA2. Le périmètre exact dépend de vos agréments : il se vérifie agrément par agrément.</p>
-<p>En France, l’<strong>autorité compétente</strong> est la Direction de la sécurité de l’aviation civile (<strong>DSAC</strong>), sauf pour les organismes agréés directement par l’EASA. C’est elle qui approuve le manuel ISMM et contrôle la mise en œuvre lors de la surveillance habituelle.</p>
+<p>En France, l’<strong>autorité compétente</strong> est la Direction de la sécurité de l’aviation civile (<strong>DSAC</strong>), sauf pour les organismes agréés directement par l’EASA. C’est elle qui approuve le manuel MGSI (Manuel de Gestion de la Sécurité de l’Information) et contrôle la mise en œuvre lors de la surveillance habituelle.</p>
 <h3>La dérogation pour les organismes sans risque</h3>
 <p>Un organisme peut demander à son autorité une <strong>dérogation</strong> (point IS.I.OR.200(e)) s’il démontre, par une analyse de risques documentée, que ses activités et services ne présentent aucun risque lié à la sécurité de l’information ayant un impact potentiel sur la sécurité aérienne. Cette dérogation est réexaminée lors de la surveillance et à chaque changement de périmètre. Même dérogé, l’organisme reste tenu de protéger les informations reçues d’autres organismes et de respecter les obligations de compte rendu d’événements.</p>`,
     },
@@ -60,7 +60,7 @@ export default {
 <tr><td>235</td><td>Sous-traitance</td><td>Encadrer les activités de management de la sécurité de l’information confiées à des tiers</td></tr>
 <tr><td>240</td><td>Personnel</td><td>Un dirigeant responsable, des responsables désignés, un personnel compétent et formé</td></tr>
 <tr><td>245</td><td>Conservation des enregistrements</td><td>Conserver les enregistrements du SGSI, en règle générale au moins 5 ans</td></tr>
-<tr><td>250</td><td>Manuel ISMM</td><td>Le manuel du SGSI, approuvé par l’autorité, avec l’engagement signé du dirigeant responsable</td></tr>
+<tr><td>250</td><td>Manuel MGSI</td><td>Le manuel du SGSI, approuvé par l’autorité, avec l’engagement signé du dirigeant responsable</td></tr>
 <tr><td>255</td><td>Changements</td><td>Gérer les modifications du SGSI selon une procédure approuvée</td></tr>
 <tr><td>260</td><td>Amélioration continue</td><td>Évaluer l’efficacité du SGSI et l’améliorer</td></tr>
 </tbody>
@@ -81,21 +81,21 @@ export default {
     {
       id: 'part-is-iso27001-nis2',
       title: 'Part-IS, ISO 27001 et NIS2',
-      html: `<p><strong>ISO 27001</strong> est un bon point de départ : la structure d’un SGSI certifié (politique, analyse de risques, mesures, audit interne, revue de direction) se retrouve dans Part-IS. Mais un SGSI ISO 27001 existant ne suffit pas tel quel :</p>
+      html: `<p><strong>ISO 27001</strong> est un bon point de départ : la structure d’un SGSI certifié (politique, analyse de risques, mesures, audit interne, revue de direction) se retrouve dans Part-IS. L’avantage de l’ISO 27001 est que son annexe A intègre des mesures de sécurité à mettre en œuvre pour traiter les risques, dont Part-IS peut s’inspirer. Mais un SGSI ISO 27001 existant ne suffit pas tel quel :</p>
 <ul>
 <li>le <strong>critère de risque</strong> de Part-IS est l’impact sur la sécurité aérienne, pas seulement la confidentialité, l’intégrité et la disponibilité de l’information ;</li>
 <li>le <strong>périmètre</strong> doit couvrir les activités agréées et les interfaces avec les autres organismes de l’aviation ;</li>
-<li>Part-IS ajoute des exigences propres : manuel ISMM approuvé par l’autorité, notification sous 72 heures, rôles réglementaires (dirigeant responsable, responsables désignés).</li>
+<li>Part-IS ajoute des exigences propres : manuel MGSI approuvé par l’autorité, notification sous 72 heures, rôles réglementaires (dirigeant responsable, responsables désignés).</li>
 </ul>
 <p>Certains organismes de l’aviation peuvent aussi relever de la directive <a href="/nis2">NIS2</a>. Le règlement prévoit que le respect d’exigences équivalentes issues de la législation européenne sur la sécurité des réseaux et des systèmes d’information puisse valoir conformité à certaines exigences de Part-IS, dans les conditions qu’il fixe. L’articulation entre les deux régimes est à valider avec votre autorité compétente.</p>`,
     },
     {
-      id: 'part-is-vigilance',
-      title: 'Les points de vigilance',
+      id: 'part-is-pieges',
+      title: 'Les pièges à éviter',
       html: `<ul>
 <li><strong>Un périmètre limité à l’informatique de gestion</strong>, sans lien avec les activités agréées ni avec la sécurité des vols.</li>
 <li><strong>Des interfaces oubliées</strong> : prestataires, sous-traitants et autres organismes de l’aviation avec lesquels l’organisme échange des données ou des systèmes.</li>
-<li><strong>Un manuel ISMM générique</strong>, recopié d’un SGSI ISO 27001, qui ne décrit ni les rôles réglementaires ni les procédures réellement appliquées.</li>
+<li><strong>Un manuel MGSI générique</strong>, recopié d’un SGSI ISO 27001, qui ne décrit ni les rôles réglementaires ni les procédures réellement appliquées.</li>
 <li><strong>Un dirigeant responsable peu impliqué</strong>, alors que Part-IS lui attribue la responsabilité du SGSI et l’engagement du manuel.</li>
 <li><strong>Une notification sous 72 heures jamais exercée</strong> : critères flous, circuit de décision inconnu, contact de l’autorité non identifié.</li>
 <li><strong>Des sous-traitants non encadrés</strong> : exigences de sécurité absentes des contrats, aucune remontée d’incident prévue.</li>
@@ -108,9 +108,9 @@ export default {
 <li><strong>Cadrer</strong> : agréments concernés, texte applicable, autorité compétente, éventuelle demande de dérogation.</li>
 <li><strong>Analyser les risques</strong> qui peuvent affecter la sécurité aérienne, en recensant les éléments exposés et les interfaces avec les autres organismes. Une méthode comme <a href="/ebios-rm">EBIOS Risk Manager</a> s’y prête bien.</li>
 <li><strong>Mesurer les écarts</strong> avec chacun des points IS.I.OR.200 à 260 (ou IS.D.OR).</li>
-<li><strong>Construire le SGSI et le manuel ISMM</strong> : politique, rôles, procédures, intégration au système de gestion de la sécurité existant, puis soumission du manuel à l’autorité.</li>
+<li><strong>Construire le SGSI et le manuel MGSI</strong> : politique, rôles, procédures, intégration au système de gestion de la sécurité existant, puis soumission du manuel à l’autorité.</li>
 <li><strong>Outiller la gestion des incidents</strong> : signalement interne, critères de notification, modèles, exercice du circuit des 72 heures.</li>
-<li><strong>Contrôler et améliorer</strong> : audit interne, <a href="/pentest">tests d’intrusion</a> sur les systèmes qui soutiennent les activités agréées, revue de direction, amélioration continue.</li>
+<li><strong>Contrôler et améliorer</strong> : comités sécurité, audit interne, <a href="/pentest">tests d’intrusion</a> sur les systèmes qui soutiennent les activités agréées, revue de direction, amélioration continue.</li>
 </ol>
 <p>Selon les orientations publiées par l’EASA, les autorités évaluent la maturité du SGSI de façon progressive : un système d’abord présent et adapté, puis opérationnel et efficace. Mieux vaut donc démontrer rapidement un socle documenté et appliqué, puis le faire mûrir.</p>`,
     },
@@ -129,12 +129,12 @@ export default {
     {
       question: 'Qui contrôle Part-IS en France ?',
       answer:
-        'L’autorité compétente qui surveille déjà l’organisme : en France, la Direction de la sécurité de l’aviation civile (DSAC), ou l’EASA pour les organismes qu’elle agrée directement. Elle approuve le manuel ISMM et vérifie la mise en œuvre du système de management.',
+        'Comme pour les autres réglementations Part, le respect de Part-IS est contrôlé annuellement par un organisme agréé par l’autorité compétente : en France, la Direction de la sécurité de l’aviation civile (DSAC), ou l’EASA pour les organismes qu’elle agrée directement. L’autorité approuve le manuel MGSI.',
     },
     {
       question: 'Faut-il être certifié ISO 27001 pour être conforme à Part-IS ?',
       answer:
-        'Non. Part-IS n’exige pas de certification. Un système de management ISO 27001 est un bon point de départ, mais il doit être adapté : critère d’impact sur la sécurité aérienne, interfaces avec les autres organismes, manuel ISMM, rôles réglementaires et notification des incidents sous 72 heures.',
+        'Non. Part-IS n’exige pas de certification. Un système de management ISO 27001 est un bon point de départ, mais il doit être adapté : critère d’impact sur la sécurité aérienne, interfaces avec les autres organismes, manuel MGSI, rôles réglementaires et notification des incidents sous 72 heures.',
     },
     {
       question: 'Quel est le délai de notification d’un incident Part-IS ?',
@@ -147,9 +147,9 @@ export default {
         'Un organisme peut demander une dérogation à son autorité s’il démontre, par une analyse de risques documentée, que ses activités ne présentent aucun risque lié à la sécurité de l’information ayant un impact potentiel sur la sécurité aérienne. La dérogation est réexaminée lors de la surveillance et à chaque changement de périmètre.',
     },
     {
-      question: 'Qu’est-ce que le manuel ISMM ?',
+      question: 'Qu’est-ce que le manuel MGSI ?',
       answer:
-        'L’ISMM (Information Security Management Manual) est le manuel qui décrit le système de management de la sécurité de l’information de l’organisme : engagement signé du dirigeant responsable, politique, rôles, procédures. Il est approuvé par l’autorité compétente et peut être combiné avec d’autres manuels de l’organisme.',
+        'Le MGSI (Manuel de Gestion de la Sécurité de l’Information, appelé ISMM dans la version anglaise du règlement) est le manuel qui décrit le système de management de la sécurité de l’information de l’organisme : engagement signé du dirigeant responsable, politique, rôles, procédures. Il est approuvé par l’autorité compétente et peut être combiné avec d’autres manuels de l’organisme.',
     },
   ],
   related: [

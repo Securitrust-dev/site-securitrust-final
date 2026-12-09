@@ -246,3 +246,4 @@ Une entrée par action publiée ou proposée, la plus récente en haut :
   site, meta, menu Gouvernance, pied de page, llms.txt, knowsAbout du schéma Organization.
   Aucun client cité, aucun tarif. Requêtes visées : « part-is », « conformité part-is »,
   « part-is aviation », « accompagnement part-is ».
+- 2026-12-09 · Claude (retours du consultant senior sur /part-is) · hero : contrôle annuel par un organisme agréé par l'autorité (DSAC), en complément des réglementations Part ; boutons du haut retirés ; bandeau ISO 27001 / PASSI / +100 clients déplacé dans une section « Pourquoi SecuriTrust » ; ISMM → MGSI (Manuel de Gestion de la Sécurité de l'Information) partout, ISMM cité une fois dans la FAQ ; annexe A d'ISO 27001 ; « Les pièges à éviter » ; comités sécurité dans la démarche.
