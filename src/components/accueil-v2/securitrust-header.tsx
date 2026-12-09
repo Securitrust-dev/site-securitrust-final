@@ -10,7 +10,7 @@ import logo from "@/assets/accueil-v2/logo-securitrust-original.png";
 const site = "https://www.securitrust.fr";
 const groupsFr = [
   { title: "Certifier", links: [["ISO 27001", "/iso27001"], ["TISAX", "/tisax"], ["HDS", "/hds"]] },
-  { title: "Se conformer", links: [["NIS2", "/nis2"], ["DORA", "/dora"], ["RGPD", "/rgpd"]] },
+  { title: "Se conformer", links: [["NIS2", "/nis2"], ["DORA", "/dora"], ["RGPD", "/rgpd"], ["Part-IS (aviation)", "/part-is"]] },
   { title: "Tester", links: [["Pentest web", "/pentest-web"], ["Pentest externe", "/pentest-externe"], ["Pentest interne", "/pentest-interne"], ["Active Directory", "/pentest-ad"], ["Microsoft 365", "/audit-o365"]] },
   { title: "Piloter", links: [["RSSI externalisé", "/rssi-externalise"], ["DPO externalisé", "/dpo-externalise"], ["Audit cybersécurité", "/audit-cybersecurite"]] },
 ];
@@ -18,7 +18,7 @@ const pagesFr = [["Cas clients", "/cas-clients"], ["Le cabinet", "/equipe"], ["R
 // Version anglaise : groupes en anglais ; les pages pas encore traduites restent en français.
 const groupsEn = [
   { title: "Certify", links: [["ISO 27001", "/iso27001"], ["TISAX", "/tisax"], ["HDS", "/hds"]] },
-  { title: "Comply", links: [["NIS2", "/nis2"], ["DORA", "/dora"], ["GDPR", "/rgpd"]] },
+  { title: "Comply", links: [["NIS2", "/nis2"], ["DORA", "/dora"], ["GDPR", "/rgpd"], ["Part-IS (aviation)", "/part-is"]] },
   { title: "Test", links: [["Web pentest", "/pentest-web"], ["External pentest", "/pentest-externe"], ["Internal pentest", "/pentest-interne"], ["Active Directory", "/pentest-ad"], ["Microsoft 365", "/audit-o365"]] },
   { title: "Steer", links: [["Outsourced CISO", "/en/outsourced-ciso"], ["Outsourced DPO", "/dpo-externalise"], ["Cybersecurity audit", "/audit-cybersecurite"]] },
 ];
